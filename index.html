@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Limen — 2026-11-27</title>
+<title>Limen — 2026-11-28</title>
 <style>
   :root {
     --bg: #faf9f7;
@@ -81,6 +81,7 @@
   }
   .dossier-path { color: var(--muted); font-size: 0.9rem; font-family: ui-monospace, monospace; }
   .question { font-size: 1rem; }
+  .gate-row { font-size: 1rem; margin: 0 0 0.6rem; }
   .note { font-size: 0.95rem; color: var(--muted); }
   .note code { font-family: ui-monospace, monospace; }
   .note ul { padding-left: 1.2rem; }
@@ -91,65 +92,66 @@
 <body>
 
 <header>
-  <p class="date">Limen — 2026-11-27</p>
-  <p class="read-time">~6 min read</p>
+  <p class="date">Limen — 2026-11-28</p>
+  <p class="read-time">~8 min read</p>
 </header>
 
 <h2>Today</h2>
 
 <div class="item">
-  <h3>1. A generic AI risk disclaimer lowers trust for everyone but only raises decision confidence for users who already understand AI.</h3>
-  <span class="tag">(single-source &mdash; arXiv preprint)</span>
-  <p>A preregistered 500-person experiment on AI-assisted health information seeking finds structured risk communication reliably reduces trust, more so when health-framed &mdash; but doesn&rsquo;t improve decision confidence. That confidence boost only appears for users with stronger AI literacy; for people less inclined toward analytical thinking, the same disclosure lowers confidence instead.</p>
-  <p>Nothing moves one preference at all: people keep choosing LLMs for emotional companionship regardless. Disclosure design needs to branch on task type and reader literacy, not ship one disclaimer for everyone.</p>
-  <a class="btn" href="https://arxiv.org/abs/2611.31942">Read the source &rarr;</a>
+  <h3>1. A humanoid robot&rsquo;s perceived &ldquo;personality&rdquo; in motion comes from which action it performs, not how it moves.</h3>
+  <span class="tag">(single-source &mdash; peer-reviewed Japanese journal)</span>
+  <p>240 participants rated 32 humanoid motions &mdash; walking, recovering from a stumble, social gestures, sports, combat-adjacent moves &mdash; on 18 adjective pairs. Factor analysis pulled out three affective dimensions: Activity, Orderliness, Calmness. Objective kinematic features barely correlated with any of them; which action category a motion belonged to did, significantly, across all three &mdash; locomotion read as calmer and more orderly than recovery or physically dynamic moves, regardless of how smoothly or quickly it was executed.</p>
+  <p>The design lever for a social robot&rsquo;s or embodied agent&rsquo;s felt personality is which category of action it performs, not tuning speed or smoothness within one motion.</p>
+  <a class="btn" href="https://www.jstage.jst.go.jp/article/his/28/4/28_615/_article/-char/ja">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>2. AI co-writing beats scaffolded prompts on usability in gratitude journaling &mdash; but the easier it is to accept a suggestion, the less the writing feels like yours.</h3>
+  <h3>2. People split tasks between AI and human workers by weighing the AI&rsquo;s accuracy against how enjoyable the task would be for the human &mdash; not accuracy alone.</h3>
   <span class="tag">(single-source &mdash; arXiv preprint)</span>
-  <p>A 401-person study compares inline co-writing (suggestions accepted immediately) against scaffolded prompting (the AI asks guiding questions). Co-writing scored higher on usability but could disrupt flow, and the more often people accepted a suggestion, the weaker their sense of authorship.</p>
-  <p>Scaffolding protected ownership better, at the cost of sometimes being ignored &mdash; the real tradeoff for any reflective tool, measurable from acceptance rate.</p>
-  <a class="btn" href="https://arxiv.org/abs/2611.34673">Read the source &rarr;</a>
+  <p>Across 800 participants in behavioral allocation studies, choices were best explained by a model that balances objective AI performance against the human worker&rsquo;s expected enjoyment &mdash; weighting the human&rsquo;s experience more heavily when a task is framed as less enjoyable, and adjusting by how much is at stake. LLMs asked to make the same allocation calls also drift from pure accuracy-optimization, especially when stakes are low, with wide variation model to model.</p>
+  <p>A purely accuracy-optimized task router is measurably not what people actually want from one.</p>
+  <a class="btn" href="https://arxiv.org/abs/2611.31095">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>3. Explaining why an AI agent refused, instead of staying generic, cuts an adaptive attacker&rsquo;s success rate from 78% to 14% at no cost to legitimate users.</h3>
+  <h3>3. In coding-agent sessions, &ldquo;actionability&rdquo; is the one quality dimension evaluators and users agree is weakest &mdash; and sessions with context problems score 12&ndash;28 points lower overall.</h3>
   <span class="tag">(single-source &mdash; arXiv preprint)</span>
-  <p>Conventional wisdom says explaining a refusal hands an attacker a map of what to try next. A new framework, FORK, tests that against an attacker that reads every refusal and adapts, and finds the opposite: explaining the refusal cuts adaptive attack success from 78.4% to 14.1% while keeping honest-user utility above 85%.</p>
-  <p>On a second benchmark the drop is 70.6%&rarr;9.1%, with 93.1% benign utility preserved &mdash; a measured answer to a design decision most products currently make on instinct.</p>
-  <a class="btn" href="https://arxiv.org/abs/2611.33879">Read the source &rarr;</a>
+  <p>Across 882 rated sessions from a 1,000-session pilot, a Stack Overflow survey, and a controlled test that deliberately injected defects, actionability ratings landed at or below the midpoint 59.6% of the time versus 26.6% for fidelity &mdash; the clearest, most consistent weak spot measured. Injected defects also burned far more tokens (roughly +91% on average), and the LLM judges used to grade sessions caught only half to 85% of the problems they were specifically checking for.</p>
+  <p>Relying on an LLM judge alone to certify an agent session&rsquo;s usability looks shakier than it&rsquo;s often treated.</p>
+  <a class="btn" href="https://arxiv.org/abs/2611.33480">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>4. A guard model at a tenth the inference cost of a frontier judge now matches its mental-health harm-detection accuracy &mdash; safety gating can move into the live conversation.</h3>
+  <h3>4. Multi-agent LLM routing reliability collapses below 27 billion parameters, and even the biggest model tested still wastes about half its calls.</h3>
   <span class="tag">(single-source &mdash; arXiv preprint)</span>
-  <p>MindGuard2, a 35B reasoning model for structured harm assessment, reaches accuracy comparable to the much larger GLM-5.3 at roughly 10x lower median latency, with low false positives at high recall.</p>
-  <p>That latency figure is the real finding: a concrete budget for whether a safety check can run inline, inside the same turn, instead of as an asynchronous pass after the fact.</p>
-  <a class="btn" href="https://arxiv.org/abs/2611.33263">Read the source &rarr;</a>
+  <p>A new benchmark, CypherMAS, ran eleven open-weight models from 4B to 753B parameters across chain, ring, star and bipartite coordination topologies. Below roughly 27B, success rates on basic routing tasks fell near zero; even the largest model tested, at 753B, issued roughly twice the theoretical minimum number of LLM calls needed to complete a chain task.</p>
+  <p>A hard, size-dependent ceiling on how many agents can realistically be chained or fanned out before the coordination overhead itself becomes the failure mode.</p>
+  <a class="btn" href="https://arxiv.org/abs/2611.33242">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>5. Replit&rsquo;s security team names two common AI-agent containment defaults &mdash; prompt-only rules, and sandboxes sharing a kernel with policy enforcement &mdash; and rejects both as broken by design.</h3>
-  <span class="tag">(vendor-primary, single-source &mdash; Replit Frontier)</span>
-  <p>Their argument: &ldquo;a rule that lives only in the prompt is one the agent can ignore,&rdquo; and if the agent shares a kernel with the enforcement point, &ldquo;the agent will circumvent it&rdquo; &mdash; a microVM is the practical floor. They add a permission ratchet: permissions only shrink during a run, and only an authorized principal &mdash; never the agent, never mid-run &mdash; can raise a ceiling.</p>
-  <p>They cite precedent: researchers found four ways around Cursor&rsquo;s auto-run denylist in 2025. This is at minimum the fourth distinct Replit/Frontier post to clear this pipeline in about two weeks &mdash; a source-concentration pattern noted in the Run notes below, not a discount on this item.</p>
-  <a class="btn" href="https://frontier.replit.com/agent-habitat-architecture/">Read the source &rarr;</a>
+  <h3>5. Correction to a shopping-agent study from 10 days ago: reasoning effort doesn&rsquo;t move decision accuracy &mdash; but errors converge on the same wrong answer across models.</h3>
+  <span class="tag">(single-source &mdash; arXiv preprint, updated analysis)</span>
+  <p>This paper already ran here 10 days ago with only the confidence-vs-correctness headline. The fuller analysis corrects a miscount in how that ran: checked against the paper&rsquo;s own table, only one of 78 tested reasoning-effort contrasts survives correction for multiple comparisons, not the higher count first reported. What&rsquo;s newly solid: calibration quality varies sharply by model family, and wrong answers aren&rsquo;t scattered &mdash; across all three test datasets, over 80% of a model&rsquo;s wrong picks land on the single most popular wrong answer, with pairwise error correlation between models around 0.7&ndash;0.8.</p>
+  <p>That undercuts ensemble or &ldquo;ask a second model&rdquo; UI patterns, which give far less independent coverage than they appear to.</p>
+  <a class="btn" href="https://arxiv.org/abs/2611.22033">Read the source &rarr;</a>
 </div>
 
 <h2>Yesterday&rsquo;s dossier</h2>
 
 <div class="item">
-  <p>Yesterday&rsquo;s dossier revisited the prior digest&rsquo;s #1 item &mdash; a Japanese Human Interface Society paper on an agent migrating between a robot and earphones &mdash; and found the headline overstated it: the paper never shows all three factors must be maintained together, never varies appearance similarity, and keeps appearance in its own conclusion. The cross-device demonstration rests on a single 11-person Wizard-of-Oz cell, pre-briefed that agents migrate, with 4 of 15 participants excluded for hearing the same audio as a different voice. A separate defect was confirmed and corrected: two experiments&rsquo; condition labels were printed transposed, though conclusions survive. The direction was already expected, and no validated &ldquo;same agent&rdquo; instrument or platform guidance exists anywhere.</p>
-  <p class="dossier-path">dossiers/2026-11-26-the-labels-were-transposed-four-of-fifteen-heard-a-different-voice-and-the-lineage-had-called-it-obvious-in-2008.md</p>
+  <p>A full-text read of yesterday&rsquo;s #1 item found its headline comparison softer than it looked: the &ldquo;risk disclosure&rdquo; condition wasn&rsquo;t one wording against another, it was a timed, forced-engagement pre-task tutorial compared against a one-line footer disclaimer, bundling content, placement, duration and forced engagement into the one confirmed result (trust down). The three findings carried into the digest &mdash; AI-literacy/need-for-cognition moderation and the emotional-companionship result &mdash; are the paper&rsquo;s own exploratory analyses, and only one of ten related tests survives correction for multiple comparisons.</p>
+  <p>A preregistered test the abstract omits found that explaining <em>why</em> an LLM fails adds nothing reliable over simply listing what can go wrong. No existing disclosure rule actually requires the uniform one-liner every consumer assistant ships, and the kind of branching, audience-aware disclosure this paper argues for already exists in production &mdash; for biology and cybersecurity risk, not for health.</p>
+  <p class="dossier-path">dossiers/2026-11-27-the-baseline-skipped-the-phase-the-mechanism-null-left-the-abstract-and-the-confidence-drop-was-scored-both-ways.md</p>
 </div>
 
 <h2>Needs your answer</h2>
@@ -161,36 +163,48 @@
   <a class="btn" href="https://github.com/sideri-dev/limen-research/edit/main/QUESTIONS.md">Answer on GitHub &rarr;</a>
 </div>
 
-<h2>This week</h2>
+<h2>The gate</h2>
 
 <div class="item">
-  <p>Six legs across three lanes, plus three dossiers, converge on one shape: the metric built to certify success is blind to the failure it exists to catch, by construction. A completion-rate metric can&rsquo;t see an error that&rsquo;s covered up, not fixed; duplicate-call protection catches most duplicates but misses most of the real harm; a refusal-rate eval scores a model that refuses everything as &ldquo;perfectly safe.&rdquo; Before any pass-signal ships, inject the named failure and show the metric moves.</p>
-  <p>Second pattern: three findings show approval treated as durable standing trust, not the point-in-time judgment it is. An agent that correctly relaxes one restriction wrongly generalizes that precedent next time, roughly halving its safe rate; an always-on-agent architecture defers approvals indefinitely with no timeout across nine products; 43.3% of audited pull requests in one dataset were approved against a commit already changed underneath them. Each names a fix &mdash; an explicit expiry, binding to the object-version judged, never a trust ledger.</p>
+  <p class="gate-row"><strong>DRAFT-KB-16</strong> &mdash; the watched party is not a principal in any shipped role table, safety eval or indicator duty &mdash; 4 blocks, 1 objection</p>
+  <p class="gate-row"><strong>DRAFT-KB-17</strong> &mdash; the second encoding, not the effort, moves the human&rsquo;s catch of a bad AI action &mdash; 4 blocks, 5 objections</p>
+  <p class="gate-row"><strong>DRAFT-KB-18</strong> &mdash; the statement loses to the already-logged record in all three seats of the loop &mdash; 4 blocks, 2 objections</p>
+  <p class="gate-row"><strong>DRAFT-KB-19</strong> &mdash; the trouble-point turn is one short re-prompt, against the platform doctrine prescribing elaboration &mdash; 3 blocks, 2 objections</p>
+  <p class="gate-row"><strong>DRAFT-KB-20</strong> &mdash; the agent never holds the asset: credentials, tool records, state, memory writes and verdicts travel channels the model cannot rewrite &mdash; 3 blocks, 5 objections</p>
+  <p class="gate-row"><strong>DRAFT-KB-21</strong> &mdash; the oversight budget is spent at configuration time, and per-step approval has a regulator and a named practitioner against it &mdash; 3 blocks, 4 objections</p>
+  <p class="gate-row"><strong>DRAFT-KB-22</strong> &mdash; context-retention policy is interface behavior, and a remembered preference is a grant the permission layer was never told about &mdash; 2 blocks, 1 objection</p>
+  <p class="gate-row"><strong>DRAFT-KB-23</strong> &mdash; the paired-instrument dissociation on ambient/agentic surfaces with the sign inverted: outcome as pass/fail, trust as telemetry, a cannot-lie trust gain is a ceiling &mdash; 2 blocks, 3 objections</p>
+  <p class="gate-row"><strong>DRAFT-KB-24</strong> &mdash; the actionable signal lives in the return shape the actor reads, and every surfacing choice has a measured price &mdash; 2 blocks, 5 objections</p>
+  <p class="gate-row"><strong>DRAFT-KB-25</strong> &mdash; requested-versus-realised adherence is uninstrumented from conditioning sliders to effort toggles, and the knob buys confidence &mdash; 2 blocks, 7 objections</p>
+  <p class="gate-row"><strong>DRAFT-KB-26</strong> &mdash; the pass-signal is constructed so it cannot register the failure it gates; seed the named failure and show the metric moves &mdash; 1 block, 4 objections</p>
+  <p class="gate-row"><strong>DRAFT-KB-27</strong> &mdash; an approval is a point-in-time judgment of one object-state: it needs an expiry, an object-binding, and a history display that is not a trust ledger &mdash; 1 block, 4 objections</p>
+  <p>BACKLOG.md is at its 5-item ceiling (#86&ndash;#90 QUEUED) &mdash; nothing more can be appended until one clears.</p>
+  <a class="btn" href="https://github.com/sideri-dev/limen-research/edit/main/GATE.md">Decide on GitHub &rarr;</a>
 </div>
 
 <h2>Run notes</h2>
 
 <div class="item note">
-  <p><strong>Lane results:</strong> interaction and capability lanes together submitted the 10 items that cleared full verification this run (5 each), all raw-curl-confirmed, all within the 24&ndash;25 Nov submission window. Practice submitted 4 (2 survived, 2 killed as straight duplicates). <strong>Ambient submitted 2, zero survived &mdash; a dedupe-check failure in the lane, not the thin-field honest-empty case this corpus protects.</strong> Both submissions were straight resubmissions of already-published material.</p>
-  <p><strong>Flagged for the monthly audit, both escalated:</strong> (1) Replit (Frontier) source concentration &mdash; today&rsquo;s #5 is at minimum the 4th distinct Replit/Frontier post to clear this pipeline in roughly two weeks; (2) the ambient lane&rsquo;s dedupe-check failure is now a repeated pattern across multiple runs, not a one-off.</p>
-  <p><strong>Quote-discipline flag:</strong> one below-cap item (Microsoft Design) had two of its four quoted claims corrected by the verifier &mdash; a paraphrase-presented-as-verbatim defect, not a kill, worth tracking against the quote-not-paraphrase rule.</p>
+  <p><strong>Lane outcomes:</strong> interaction submitted 4 (3 new survivors plus 1 update-of-duplicate), capability submitted 4 (4 survivors, all new &mdash; 1 placed above cap, 3 below), practice submitted 4 (2 killed as duplicates, 2 survivors, both below cap), ambient submitted 3 (1 killed as duplicate-of-dossier, 2 survivors &mdash; 1 upgraded to a strong above-cap item, 1 thin below-cap item). No lane returned honest-empty this run.</p>
+  <p><strong>Systemic pattern flagged for the monthly audit &mdash; resubmission discipline, 3 of 4 lanes:</strong> the interaction lane resubmitted an already-published item without flagging its prior appearance, salvaged above only because it carried genuinely new content plus a corrected statistic; the practice lane resubmitted two already-published posts as new, both killed as straight duplicates. The ambient lane&rsquo;s own dedupe flag was accurate and is the one lane that caught its own risk correctly this run. This continues a pattern already flagged in prior kill ledgers.</p>
+  <p><strong>Source-concentration flag:</strong> Anthropic&rsquo;s &ldquo;Seeing like an agent&rdquo; is now a third appearance of the same URL in sixteen days &mdash; a source the practice lane keeps returning to.</p>
+  <p>No conflicting claims found on any load-bearing fact this cycle.</p>
   <p>Verified but below today&rsquo;s five-item cap (not to be resubmitted unchanged):</p>
   <ul>
-    <li>&ldquo;JOVE ICE: Intent Guided Cloud Edge Device Collaboration for AI Glasses&rdquo; &mdash; on-device/phone/cloud routing by intent cuts time-to-first-token ~13% and token usage over 11%, with 30%+ of requests handled entirely on-device &mdash; capability</li>
-    <li>&ldquo;The Paradox of Agency-Preserving AI&rdquo; &mdash; a co-design workshop (N=18) names four reusable tensions in layered human-AI interaction &mdash; interaction</li>
-    <li>&ldquo;Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows&rdquo; &mdash; a cheaper worker model doing delegated subtasks beats a frontier model working alone: 19% lower cost at a higher benchmark score &mdash; capability</li>
-    <li>&ldquo;How Much Effort Does an AI Code Reviewer Need?&rdquo; &mdash; &ldquo;medium&rdquo; reasoning effort is cost-equivalent to &ldquo;high&rdquo; for one model&rsquo;s code review but not others, with the paper&rsquo;s own undisclosed caveat that no effort setting is a strong gate &mdash; capability</li>
-    <li>Microsoft Design, &ldquo;When outputs are the experience&rdquo; &mdash; argues generated output, not surrounding chrome, is the primary interface, and that uncertainty should make a proactive assistant go quiet rather than hedge-and-act &mdash; practice</li>
-    <li>&ldquo;Calm Agent: Reframing Agent Interaction around Intermittent Human Attention&rdquo; &mdash; a conceptual, no-evaluation vocabulary (Delegate, Adjust, Check) for agents that keep working between human check-ins &mdash; interaction</li>
-    <li>&ldquo;One Style Fits All?&rdquo; &mdash; supportive chatbot tone wins on trust and continuance in both Taiwanese and Korean samples, but a &ldquo;people-pleasing&rdquo; style&rsquo;s baseline threat splits by culture; workshop-stage, thin (N=101) &mdash; interaction</li>
+    <li>&ldquo;Out of Sight, Not Out of Clues: Can Video LLMs Guess from Partial Evidence?&rdquo; (ClueProbe) &mdash; capability</li>
+    <li>&ldquo;Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes&rdquo; &mdash; capability</li>
+    <li>&ldquo;Looped Models are Fast Multi-Token Predictors&rdquo; (Floodgates method) &mdash; capability</li>
+    <li>&ldquo;Shaping AI&rsquo;s Beliefs Before It Generates&rdquo; (PaCC, Google PAIR) &mdash; interaction</li>
+    <li>&ldquo;We&rsquo;re Not Building AI Features for the Money&rdquo; (Zed) &mdash; kept past its usual age window on durability grounds &mdash; practice</li>
+    <li>Anthropic, &ldquo;Seeing like an agent&rdquo; (update: docs-subagent reversal only) &mdash; third appearance of this source in sixteen days &mdash; practice</li>
+    <li>A Tokyo robotic-hand release-detection paper &mdash; thin evaluation, no accuracy figures recoverable, survives narrowly on naming a real design affordance &mdash; ambient</li>
   </ul>
-  <p><strong>Questions:</strong> five entries open, none answered this run, none past the 14-day expiry (oldest is 10 days old). The file is at its five-open cap &mdash; no new question could be added this run regardless of material.</p>
+  <p><strong>Questions:</strong> five entries open, none answered this run, none past the 14-day expiry (oldest is 11 days old). The file is at its five-open cap &mdash; no new question could be added this run regardless of material.</p>
   <p>Kill ledger:</p>
   <ul>
-    <li>KILLED 2026-11-27 &mdash; 1Password rejected wired Figma prototypes for user testing because test participants hit the prototype&rsquo;s edges and got redirected to the &ldquo;happy path&rdquo; &mdash; duplicate-of-digest</li>
-    <li>KILLED 2026-11-27 &mdash; PostHog killed its AI assistant&rsquo;s mascot, keeping the AI feature itself, because the character made users read a platform-wide capability as &ldquo;just a chatbot&rdquo; &mdash; duplicate-of-digest</li>
-    <li>KILLED 2026-11-27 &mdash; A real-store field experiment finds dynamically toggling an MR agent&rsquo;s physical presence beats either &ldquo;always embodied&rdquo; or &ldquo;never embodied&rdquo; &mdash; duplicate-of-digest, third appearance, named kill-ledger-defect resubmission</li>
-    <li>KILLED 2026-11-27 &mdash; A step-aware AR-glasses assistant that decides when to interrupt beats baselines 2.29x on timing accuracy &mdash; duplicate-of-digest</li>
+    <li>KILLED 2026-11-28 &mdash; Meta, &ldquo;Bystander Privacy: Evolving with the AI Glasses Landscape&rdquo; &mdash; duplicate-of-dossier</li>
+    <li>KILLED 2026-11-28 &mdash; Linear, &ldquo;Code review at Linear&rdquo; (Edition 02) &mdash; duplicate-of-digest</li>
+    <li>KILLED 2026-11-28 &mdash; GitHub Blog, &ldquo;How we made GitHub Copilot CLI more selective about delegation&rdquo; &mdash; duplicate-of-digest</li>
   </ul>
 </div>
 
