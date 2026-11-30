@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Limen — 2026-11-29</title>
+<title>Limen — 2026-11-30</title>
 <style>
   :root {
     --bg: #faf9f7;
@@ -92,66 +92,66 @@
 <body>
 
 <header>
-  <p class="date">Limen — 2026-11-29</p>
-  <p class="read-time">~6 min read</p>
+  <p class="date">Limen — 2026-11-30</p>
+  <p class="read-time">~5 min read</p>
 </header>
 
 <h2>Today</h2>
 
 <div class="item">
-  <h3>1. Structured risk disclosure lowers trust in health-advice LLMs but doesn&rsquo;t make reliance decisions any better.</h3>
-  <span class="tag">(single-source &mdash; preregistered arXiv preprint)</span>
-  <p>A preregistered N=500 experiment found that structured risk communication &mdash; &ldquo;here&rsquo;s what could go wrong&rdquo; framing meant to help someone judge how much to trust the answer &mdash; &ldquo;significantly reduced trust, more so with health-specific framing, but did not improve confidence in reliance decision.&rdquo; The effect splits by audience: disclosure raised decision confidence for people with stronger AI knowledge but lowered it for people less inclined toward analytical thinking.</p>
-  <p>That undercuts shipping one generic &ldquo;AI can make mistakes&rdquo; footer and calling the disclosure duty done &mdash; it argues for literacy-segmented copy instead.</p>
-  <a class="btn" href="https://arxiv.org/abs/2611.31942">Read the source &rarr;</a>
-</div>
-
-<hr>
-
-<div class="item">
-  <h3>2. In AI-assisted gratitude writing, inline co-writing and prompted scaffolding trade usability for ownership.</h3>
+  <h3>1. A study of Bangladeshi developers names the actual cost of vibe coding: the saved time goes straight into verification.</h3>
   <span class="tag">(single-source &mdash; arXiv preprint)</span>
-  <p>A 401-person, 2x2 study (&ldquo;Supporting Without Taking Over: AI Support in Gratitude Writing&rdquo;) found co-writing &mdash; inline suggestions as you type &mdash; rated higher on usability, but the more suggestions people accepted, the weaker their sense of agency over the result. Scaffolding &mdash; prompts rather than inline text &mdash; gave people stronger felt ownership but was sometimes just ignored.</p>
-  <p>A real, quantified tradeoff for any reflective-writing product, though the domain studied is specifically gratitude journaling, not writing tools generally.</p>
-  <a class="btn" href="https://arxiv.org/abs/2611.34673">Read the source &rarr;</a>
+  <p>A mixed-methods study (116 surveyed, 14 interviewed) found developers using AI coding agents moved planning into agent-read files, drew delegation boundaries, treated token cost as a real constraint &mdash; and spent most of the saved time on checking output, careful readers catching fewer bugs than hoped. The authors name this &ldquo;the competence paradox of vibe coding&rdquo;: &ldquo;a tool marketed as flattening expertise instead rewards a second, undocumented expertise in operating it.&rdquo;</p>
+  <p>Lesson: a tool treating generation as the finish line, with no surface for <em>what</em> to verify, doesn&rsquo;t cut that cost &mdash; it hides and relocates it.</p>
+  <a class="btn" href="https://arxiv.org/abs/2611.36449">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>3. Notion&rsquo;s own account of why it walked back permissive-by-default agent access.</h3>
+  <h3>2. Linear&rsquo;s own account of why it built &ldquo;delegation&rdquo; as a separate data primitive instead of reusing sub-issues.</h3>
   <span class="tag">(single-source, vendor-primary &mdash; engineering blog)</span>
-  <p>Notion&rsquo;s engineering team describes the incident that forced the change plainly: &ldquo;Users ended up giving agents broad write access to Slack, and on several occasions, those agents even posted to #general&hellip; Clearly, this was not the users&rsquo; intent!&rdquo; Their takeaway &mdash; &ldquo;Giving them permission to do everything is dangerous, and having permission to do nothing is rarely useful&rdquo; &mdash; lands on graduated, resource-scoped permissions (read-and-reply, triggered-thread-only) instead of one binary toggle. They also name why most integration protocols don&rsquo;t support this yet: built for single-player use, not resource-based permissions.</p>
-  <p>This post runs well past the usual week-old cutoff for this kind of material, but an incident-driven account of a real failure mode holds up regardless of age.</p>
-  <a class="btn" href="https://www.notion.com/blog/how-we-built-security-into-custom-agents">Read the source &rarr;</a>
+  <p>Linear&rsquo;s inbox-mirroring model for agent work &ldquo;pushed a lot of complexity onto the developer,&rdquo; so the team considered sub-issues for human-agent handoff and rejected them: &ldquo;Sub-issues are intentionally independent, each with its own status and owner&rdquo; &mdash; wrong for something supervised and revocable. They built delegation as its own primitive: assigned only to a human, delegated only to an agent.</p>
+  <p>16 months old, past the usual week-old cutoff for this kind of material, but a shipped product&rsquo;s own account of a rejected alternative holds up regardless of age.</p>
+  <a class="btn" href="https://linear.app/blog/our-approach-to-building-the-agent-interaction-sdk">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>4. Head-on beats oblique approach for home robots in both Japan and the UK &mdash; even though stopping distance itself differs by culture.</h3>
-  <span class="tag">(single-source, pilot study &mdash; IEEE RO-MAN 2026)</span>
-  <p>A RO-MAN 2026 pilot study (Japan N=48, UK N=44) had people watch videos of a robot approaching and say when to stop it. Japanese participants let the robot get closer before stopping it than UK participants did &mdash; but both groups stopped sooner for head-on approaches than oblique ones, and rated head-on as more polite. The authors caveat this honestly as a small online pilot needing more power and better stimuli.</p>
-  <p>The practical read: approach angle looks like a higher-leverage, culture-agnostic design lever than trying to tune one global stopping-distance number for every market.</p>
-  <a class="btn" href="https://eprints.gla.ac.uk/393193/">Read the source &rarr;</a>
+  <h3>3. Microsoft Research finds voice-agent turn-taking has a tunable &ldquo;pushiness&rdquo; dial, and people who tuned it set it low.</h3>
+  <span class="tag">(single-source &mdash; Microsoft Research, arXiv preprint)</span>
+  <p>RESPOND treats backchannel intensity (&ldquo;mm-hm, I&rsquo;m listening&rdquo;) and turn-claim aggressiveness (how readily the agent jumps in) as two independent dials, not one pause-length threshold. In a small pilot, half the participants who set their own ideal put turn-claim aggressiveness near the bottom of the range &mdash; higher felt &ldquo;too pushy&rdquo; or &ldquo;constantly jumping in,&rdquo; while moderate backchannel &ldquo;felt like someone was listening&rdquo; (the classifier backing it: 87% overall accuracy, 90.2% F1 on correctly staying silent).</p>
+  <p>Don&rsquo;t default a voice agent&rsquo;s interruption behavior toward what sounds conversationally &ldquo;natural&rdquo; &mdash; these are separable settings, and restraint won here.</p>
+  <a class="btn" href="https://arxiv.org/abs/2603.21682">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>5. Superhuman rebuilt their AI integration layer from scratch rather than wrap their existing API, and built in undo.</h3>
-  <span class="tag">(single-source, vendor-primary &mdash; engineering blog)</span>
-  <p>Their engineering post is explicit about the choice: &ldquo;Instead of wrapping the API in an MCP server, we built the MCP with a lens focused on &lsquo;agent ergonomics.&rsquo;&rdquo; Concretely: full Markdown pages instead of dozens of granular API calls, every tool call returning a direct link so an agent never has to stop and look something up, synchronous one-request-per-action instead of multi-step round trips &mdash; and a built-in undo &ldquo;just like you would with your own edit&rdquo; for anything the AI does in a shared, team-visible document.</p>
-  <p>A clean argument against treating your existing API as your agent interface by default.</p>
-  <a class="btn" href="https://blog.superhuman.com/how-we-rebuilt-the-ai-in-superhuman-docs/">Read the source &rarr;</a>
+  <h3>4. For hospital delivery robots, refusing a mission beats scheduling it better.</h3>
+  <span class="tag">(single-source &mdash; arXiv preprint)</span>
+  <p>A simulation replaying 33,079 real dispatch requests from University Medical Center Freiburg compared a forecasting-aware scheduler against an admission gate that only accepts a mission if idle staff could actually help if the robot fails. Forecasting alone still left 46% of missions starting with no transporter free; the gate halved the calls for human help and cut delay further, while a heavier CP-SAT scheduler &ldquo;adds no selection value beyond the rollout.&rdquo;</p>
+  <p>For a robot working beside finite human support, the highest-leverage decision is at acceptance, not routing.</p>
+  <a class="btn" href="https://arxiv.org/abs/2611.37626">Read the source &rarr;</a>
+</div>
+
+<hr>
+
+<div class="item">
+  <h3>5. Claude Opus 5.5 quietly changed how agent progress gets surfaced, breaking any interface leaning on between-call text.</h3>
+  <span class="tag">(vendor-primary &mdash; model documentation)</span>
+  <p>Two breaking changes confirmed on Anthropic&rsquo;s own docs: forcing a specific tool call now returns a 400 error (fix: <code>tool_choice: "auto"</code> plus <code>strict: true</code>), and text that used to stream between tool calls now arrives wrapped in &ldquo;thinking&rdquo; blocks, empty by default &mdash; &ldquo;an application that streams them to its users goes quiet between tool calls, with no error.&rdquo; That&rsquo;s the exact trap this corpus&rsquo;s plan/progress-display watch tracks: an interface relying on inter-call narration goes dark on this model, silently.</p>
+  <p>A progress surface on Claude now needs thinking-block output explicitly requested, or the signal moved to tool-call boundaries.</p>
+  <a class="btn" href="https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5">Read the source &rarr;</a>
 </div>
 
 <h2>Yesterday&rsquo;s dossier</h2>
 
 <div class="item">
-  <p>Yesterday&rsquo;s #1 item doesn&rsquo;t hold up as reported. The robot-motion study&rsquo;s &ldquo;240-person&rdquo; category result is actually an analysis of 32 motions, not 240 people &mdash; each participant rated only four motions, and the paper says explicitly the 240 are not the inferential unit for that finding. The digest&rsquo;s &ldquo;personality,&rdquo; &ldquo;not kinematic features,&rdquo; and &ldquo;locomotion&rdquo; framing are each wrong against the full text: the measured construct is affective impression on three factors, one of 27 feature correlations did survive correction, and the two slow gaits &mdash; not &ldquo;locomotion&rdquo; broadly &mdash; top the table.</p>
-  <p>The 32 stimuli are a hobby robot kit&rsquo;s factory-preset motions, two of which are the vendor&rsquo;s own built-in &ldquo;happy&rdquo; and &ldquo;disappointed&rdquo; gestures, contradicting the paper&rsquo;s claim that no emotion-designed motion was included. What survives: on one small robot seen on video, slow steady gaits read as calmer and more orderly than getting up, gesturing, sport or combat motions &mdash; a narrow finding, not evidence that choosing a category is a usable design lever over tuning a movement.</p>
-  <p class="dossier-path">dossiers/2026-11-28-the-240-was-not-the-inferential-unit-the-stimuli-were-a-hobby-kits-factory-presets-and-the-category-that-won-was-defined-by-speed.md</p>
+  <p>No study varies render latency in a generative editing interface &mdash; image, video, audio or 3D &mdash; while scoring behavior on a continuous control; twelve shipped systems since 2022 picked their interaction model (live drag vs. batch vs. a pre-rendered step strip) from an assumed latency number, none testing the alternative. On ordinary controls the delay-to-behavior relationship is well measured and isn&rsquo;t a sharp cliff: accuracy degrades smoothly across 0&ndash;300ms, yet a slider swapping live updates for wait-then-render nearly doubled search time at just 20ms of delay.</p>
+  <p>The best-evidenced fix &mdash; decoupling fidelity from responsiveness, since blurry live previews matched full-resolution results &mdash; is untested on generative output, where a preview can simply be <em>wrong</em> in a way a blurry frame can&rsquo;t. Teleoperation research supplies the transferable law: people abandon continuous control once delay reaches seconds, and completion time scales with commit-and-check cycles, not raw delay &mdash; the lever is the number of waits, not milliseconds per wait. A long-cited &ldquo;100ms&rdquo; figure behind dynamic-query sliders turns out unmeasured, and two Japanese human-factors studies behind an existing internal latency reference, read in full, are far smaller (N=6, N=3) than assumed.</p>
+  <p class="dossier-path">dossiers/2026-11-29-the-threshold-was-never-measured-on-a-generative-control-the-20-ms-was-a-dwell-rule-and-the-lever-is-the-number-of-waits.md</p>
 </div>
 
 <h2>Needs your answer</h2>
@@ -166,25 +166,24 @@
 <h2>Run notes</h2>
 
 <div class="item note">
-  <p><strong>Lane outcomes:</strong> interaction and practice each placed 2, ambient placed 1. Capability produced zero items in today&rsquo;s top 5 &mdash; two of its four submissions were straight duplicates of already-published material, and its remaining two, while fully verified with dated near-term deadlines, lost the ranking competition on durability grounds. Ambient&rsquo;s effective yield was 1 new item, not 2 &mdash; one submission was a straight duplicate the lane should have caught.</p>
-  <p><strong>Structural flags for the monthly audit:</strong> capability resubmitted two already-published items without flagging the republish &mdash; a recurring pattern recently. Three of practice&rsquo;s four submissions ran well outside the usual recency window with little self-flagging of their age. The ambient lane&rsquo;s duplicate this run should have been caught before verification. One source &mdash; IEEE RO-MAN &mdash; cleared full verification cleanly despite not being on the ambient lane&rsquo;s standard source list, flagged as a candidate addition.</p>
-  <p>No conflicting claims found on any load-bearing fact this cycle.</p>
+  <p><strong>Lane outcomes:</strong> interaction, practice and capability each placed 1, ambient placed 2 &mdash; all four daily lanes represented, no lane returned empty. The practice lane effectively failed despite submitting four raw items: only the Linear delegation-SDK item survived; the other three died on dedupe.</p>
+  <p><strong>Structural flag for the monthly audit, repeated:</strong> two of this run&rsquo;s practice-lane kills (Vercel&rsquo;s design.md post, Raycast&rsquo;s usage-based-pricing post) are the exact two items a prior digest already named as a &ldquo;recurring structural gap&rdquo; and &ldquo;nine-plus resubmissions,&rdquo; resurfacing again ten days later. Whatever source list feeds the practice-research lane is returning the same handful of old posts on a loop &mdash; flagged by name for the next audit, not fixed here.</p>
+  <p>No conflicting claims found on any load-bearing fact this run. Three recency exceptions applied and noted: a 16-month-old Linear post (shipped-decision carve-out), an 8-month-old Microsoft Research preprint (design-pattern carve-out), and a 69-day-old Anthropic docs change (live architectural-constraint carve-out) &mdash; none kept on age alone.</p>
   <p>Verified but below today&rsquo;s five-item cap (not to be resubmitted unchanged):</p>
   <ul>
-    <li>&ldquo;Where is the Interface for the AI Harness?&rdquo; &mdash; a position paper whose cited incident (an AI agent bypassing government access controls, publicly disclosed by a national leader) is independently corroborated across six outlets &mdash; interaction</li>
-    <li>&ldquo;Calm Agent&rdquo; &mdash; names a Delegate/Adjust/Check vocabulary, untested against alternatives &mdash; interaction</li>
-    <li>Anthropic retires a fast-mode pricing tier tomorrow (Nov 30) &mdash; capability</li>
-    <li>A major model provider deprecates two models into silent reroute and doubles pricing on another starting Dec 1 &mdash; capability</li>
+    <li>Provenance Lab (Sachit Mahajan, arXiv:2611.36194): single-source-link citation UI for AI summaries tops out near 56% top-1 accuracy &mdash; interaction</li>
+    <li>CHiLLER (arXiv:2611.36012, accepted WSDM 2027 Demonstrations): calibrated routing sends 16.1% of grading decisions to humans, catches 75% of large errors; a demo-track acceptance, not full peer review &mdash; interaction</li>
+    <li>ARRANGE (arXiv:2611.29283): readable intermediate artifacts and composer-approval checkpoints instead of one-shot generation; authors&rsquo; own disclaimer it is not evidence of general usability &mdash; interaction</li>
+    <li>Anthropic retires Claude Opus 4.8 fast mode today: the OTPS-vs-TTFT distinction and exact error/migration mechanics, not just the bare retirement date &mdash; capability</li>
+    <li>Google&rsquo;s Gemini 4 pricing doubles Dec 1 for the Argon and Carbon variants only; Neon and Hydrogen stay flat &mdash; capability</li>
   </ul>
-  <p><strong>Questions:</strong> four entries open, none answered this run, none past the 14-day expiry (oldest is 12 days old). No new question added &mdash; nothing in today&rsquo;s material clears the research-direction bar on its own merits.</p>
+  <p><strong>Questions:</strong> five entries open, none answered this run, none past the 14-day expiry (oldest is 13 days). At the five-open cap &mdash; no new question added.</p>
   <p>Kill ledger:</p>
   <ul>
-    <li>KILLED 2026-11-29 &mdash; Granola&rsquo;s four-way failure taxonomy &mdash; named kill-ledger defect, duplicate-of-digest</li>
-    <li>KILLED 2026-11-29 &mdash; &ldquo;Fidelity Collapses with Table Size, Not Turn Count&rdquo; &mdash; duplicate-of-digest</li>
-    <li>KILLED 2026-11-29 &mdash; &ldquo;Mobile AI Factory&rdquo; &mdash; duplicate-of-digest</li>
-    <li>KILLED 2026-11-29 &mdash; &ldquo;Delegating or Doing?&rdquo; &mdash; duplicate-of-digest, second time this exact paper submitted</li>
-    <li>KILLED 2026-11-29 &mdash; a six-facet taxonomy of &ldquo;intent&rdquo; across 198 SIGCHI papers &mdash; generic-relevance, fails decision test</li>
-    <li>KILLED 2026-11-29 &mdash; Cursor&rsquo;s &ldquo;Plan Mode&rdquo; post &mdash; stale, no valid durability reason</li>
+    <li>KILLED 2026-11-30 &mdash; Linear&rsquo;s CEO names chat-as-default and step-by-step approval as the two agent-interface defaults to reject (Every.to) &mdash; duplicate-of-digest</li>
+    <li>KILLED 2026-11-30 &mdash; Vercel&rsquo;s first public design-prompt for agents failed because models each read &ldquo;subjective design language&rdquo; differently &mdash; duplicate-of-digest, named resubmission defect (4th+ occurrence)</li>
+    <li>KILLED 2026-11-30 &mdash; Raycast: a flat AI subscription broke once chat turned into multi-step agentic work &mdash; duplicate-of-digest, named resubmission defect (10+ occurrences)</li>
+    <li>KILLED 2026-11-30 &mdash; a J-STAGE paper on cross-device agent identity surviving a robot-to-earphone handoff &mdash; duplicate-of-digest</li>
   </ul>
 </div>
 
