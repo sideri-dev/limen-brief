@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Limen — 2026-12-02</title>
+<title>Limen — 2026-12-03</title>
 <style>
   :root {
     --bg: #faf9f7;
@@ -104,66 +104,66 @@
 <body>
 
 <header>
-  <p class="date">Limen — 2026-12-02</p>
+  <p class="date">Limen — 2026-12-03</p>
   <p class="read-time">~6 min read</p>
 </header>
 
 <h2>Today</h2>
 
 <div class="item">
-  <h3>1. Notion killed its AI email client because more than half its users had stopped opening the inbox.</h3>
-  <span class="tag">(corroborated by 7+ outlets &mdash; not single-source)</span>
-  <p>Notion is retiring the Notion Mail inbox (web, desktop, iOS) September 22, 2026. In Notion&rsquo;s own words: &ldquo;more than half of Notion Mail users manage emails without ever opening their inbox. So, we&rsquo;re going all in on using agents to run your inbox.&rdquo; Launched April 2025, so roughly 17 months of life.</p>
-  <p>The template: once an agent genuinely absorbs a workflow, don&rsquo;t redesign the manual interface around it &mdash; retire it, but only once usage data says people actually stopped touching it.</p>
-  <p class="btn-disabled">Source link unavailable this run &mdash; see Run notes below</p>
+  <h3>1. In a real hospital rollout, radiologists&rsquo; skepticism toward AI-positive flags nearly halved over two years &mdash; while trust in AI-negative calls stayed almost automatic throughout.</h3>
+  <span class="tag">(single-source &mdash; arXiv preprint, econ.GN)</span>
+  <p>A paper tracking over 100,000 scans read by nearly 400 radiologists finds the asymmetry everyone assumes about AI oversight &mdash; people trust clearances more than flags &mdash; is not fixed, it decays with exposure: &ldquo;radiologists initially reject AI-positive PEs in 30% of cases, dropping to 12% by year two,&rdquo; while agreement on AI-negative calls held at 97% throughout.</p>
+  <p>This is a multi-year, real-deployment trajectory, not a lab snapshot, and it argues for monitoring reliance drift after rollout rather than assuming a launch-day calibration holds &mdash; and for treating a flag and a clearance as two separately-calibrating trust relationships, not one dial.</p>
+  <a class="btn" href="https://arxiv.org/abs/2601.13379">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>2. Atlassian killed &ldquo;agent sprawl&rdquo; &mdash; dozens of named, personified agents &mdash; for a vocabulary of discoverable Skills with no persona attached.</h3>
+  <h3>2. A six-week wearable deployment finds sensor-only stress detection misses what people actually feel &mdash; and users chose the slower, costlier conversational check-in anyway.</h3>
+  <span class="tag">(single-source &mdash; arXiv preprint)</span>
+  <p>Twenty-one participants wore a sensor for six weeks; the paper reports they &ldquo;reported stress or uncertainty even during physiologically quiet periods, when the watch recorded data but the system detected no episode.&rdquo; The team&rsquo;s own conversational alternative took more time and effort &mdash; and 15 of 21 participants preferred it for long-term reporting regardless.</p>
+  <p>The lesson for ambient health tech: passive sensing alone misses exactly the moments it reads as fine, and people will pay a usability cost for a channel they trust more.</p>
+  <a class="btn" href="https://arxiv.org/abs/2612.00283">Read the source &rarr;</a>
+</div>
+
+<hr>
+
+<div class="item">
+  <h3>3. GenAI facilitation doesn&rsquo;t just speed up group work &mdash; it reshuffles who does what, trading proposing and questioning for evidence-checking and repair.</h3>
+  <span class="tag">(single-source &mdash; arXiv preprint)</span>
+  <p>Seventy-one students across 48 group sessions, with and without GenAI support: substantive messages were more likely to involve &ldquo;evidence use, evaluation, challenge, or repair,&rdquo; but less likely to involve &ldquo;questioning, explanation, proposing, or decision-making,&rdquo; when GenAI was in the loop.</p>
+  <p>A facilitation tool doesn&rsquo;t add capability neutrally onto a group&rsquo;s existing dynamic &mdash; it quietly suppresses some conversational moves while amplifying others, and that tradeoff belongs in the design brief, not just the output metrics.</p>
+  <a class="btn" href="https://arxiv.org/abs/2612.03526">Read the source &rarr;</a>
+</div>
+
+<hr>
+
+<div class="item">
+  <h3>4. Point-cloud VR beats flat video for correcting a misbehaving robot &mdash; and supervising more robots at once costs coverage, not just attention.</h3>
+  <span class="tag">(single-source &mdash; arXiv preprint)</span>
+  <p>Three studies, 72 participants, comparing desktop video, VR video, and VR point-cloud interfaces for robot teleoperation: point-cloud &ldquo;supported higher recovery and shorter corrections than both RGB interfaces,&rdquo; while larger fleets under one supervisor &ldquo;reduced coverage and delayed assistance&rdquo; even though aggregate throughput looked fine.</p>
+  <p>Two separate design lessons: spatial point-cloud rendering is worth the engineering for correction tasks specifically, and a fleet dashboard that reports throughput can hide the fact that coverage is quietly degrading.</p>
+  <a class="btn" href="https://arxiv.org/abs/2612.02316">Read the source &rarr;</a>
+</div>
+
+<hr>
+
+<div class="item">
+  <h3>5. &ldquo;Approve&rdquo; is the wrong verb &mdash; Vercel&rsquo;s own design guidance names reviewer actions by the authority a reviewer actually has, not a universal gate.</h3>
   <span class="tag">(single-source, vendor-primary)</span>
-  <p>Atlassian names the failure directly: &ldquo;Rapid launches produced agent sprawl: dozens of role-based, personified agents, inconsistent UX, and confusion,&rdquo; compounding into &ldquo;incoherence, increased cognitive load, and ultimately, low adoption.&rdquo; The fix: dissolve named agents into &ldquo;Skills&hellip; easy to discover through slash commands and menus, while natural language chat can invoke the appropriate skill behind the scenes.&rdquo;</p>
-  <p>A specific argument against shipping a roster of named AI &ldquo;teammates&rdquo; &mdash; the capability should be the unit of exposure, not the persona.</p>
-  <p class="btn-disabled">Source link unavailable this run &mdash; see Run notes below</p>
-</div>
-
-<hr>
-
-<div class="item">
-  <h3>3. AI writing assistants volunteer style direction far more often than users ask for it &mdash; and a bounded yes/no prompt lands better than an open-ended one.</h3>
-  <span class="tag">(single-source &mdash; arXiv preprint)</span>
-  <p>Across 355,844 conversations and 510,511 writing artifacts, only about a quarter carry explicit human style direction, while the assistant itself suggests style directions 4.2 times as often &mdash; and bounded yes/no suggestions get more engagement than open-ended ones.</p>
-  <p>For co-writing tools, this flips an assumption: style control shouldn&rsquo;t be left implicit and user-initiated; the system should proactively offer it, and offer it narrowly.</p>
-  <a class="btn" href="https://arxiv.org/abs/2612.00474">Read the source &rarr;</a>
-</div>
-
-<hr>
-
-<div class="item">
-  <h3>4. A robot that moves unpredictably never stops being uncomfortable, no matter how many times you see it do it.</h3>
-  <span class="tag">(single-source &mdash; peer-reviewed journal)</span>
-  <p>A physiological study (International Journal of Social Robotics, online since January 2026) compared predictable robot approach against irregular stop-and-restart motion. Predictable motion let tension measurably drop across trials &mdash; habituation; irregular motion kept discomfort, arousal and skin-conductance elevated with no habituation at all.</p>
-  <p>The lever for any robot sharing space with people isn&rsquo;t path smoothness or collision-avoidance correctness &mdash; it&rsquo;s predictability. Get that wrong and people never get used to it.</p>
-  <p class="btn-disabled">Source link unavailable this run &mdash; see Run notes below</p>
-</div>
-
-<hr>
-
-<div class="item">
-  <h3>5. The preference sliders people fill in to personalize an AI barely predict what they actually reward in real conversations.</h3>
-  <span class="tag">(single-source &mdash; arXiv preprint)</span>
-  <p>Linking 1,500 participants&rsquo; stated priorities to 8,011 real conversations across 21 LLMs, the two line up only weakly &mdash; mean within-person rank correlation 0.22 &mdash; and knowing stated priorities didn&rsquo;t meaningfully improve predictions of how someone would rate a new conversation.</p>
-  <p>The fix: validate preference-elicitation UI against a strong population-default baseline first, then calibrate to each person&rsquo;s own rating level. A direct challenge to shipping stated-preference sliders as if ticking boxes equals personalizing.</p>
-  <p class="btn-disabled">Source link unavailable this run &mdash; see Run notes below</p>
+  <p>&ldquo;&lsquo;Approve&rsquo; is an ambiguous button when several approvals exist in the same process,&rdquo; the post argues, prescribing named actions instead &mdash; &ldquo;Confirm category&hellip; Change category&hellip; Request information&rdquo; &mdash; plus two disclosure rules: never fabricate a rationale and present it as the model&rsquo;s own reasoning, and never treat acceptance rate as proof the suggestions were correct.</p>
+  <p>A concrete, shippable vocabulary for reviewer verdicts beyond accept/reject.</p>
+  <a class="btn" href="https://vercel.com/i/human-review-enterprise-ai-decisions">Read the source &rarr;</a>
 </div>
 
 <h2>Yesterday&rsquo;s dossier</h2>
 
 <div class="item">
-  <p>&ldquo;Consent-based restoration&rdquo; turns out not to be a consent surface at all &mdash; it&rsquo;s a key-escrow architecture that turns every face in frame into an encrypted biometric template, held and later recoverable by a trusted third party, and the CHI &rsquo;26 paper that supplies its one measured finding didn&rsquo;t build the protocol itself (a separate PerCom paper did). The real contribution is an incentive inversion the paper&rsquo;s own footnote half-hides: protection is unconditional, &ldquo;opt-in&rdquo; actually means opting in to being un-blurred, and a bystander who never enrolls gets the strongest protection available.</p>
-  <p>Its two load-bearing guarantees are unmeasured &mdash; the &ldquo;strong privacy guarantee&rdquo; rests on a similarity threshold tuned on just fifteen face embeddings, and the retention period for every encrypted face is specified only as &ldquo;a fixed time window,&rdquo; with no number. Two regulators (the EDPB and Japan&rsquo;s own camera-image guidelines) independently treat irreversibility as the actual test for whether blurring counts as erasure at all &mdash; which this protocol, being reversible by design, fails. A companion CHI &rsquo;26 paper tested the same mechanism the same week and found its precondition rejected by participants outright &mdash; and neither paper cites the other.</p>
-  <p class="dossier-path">dossiers/2026-12-01-consent-based-restoration-is-an-escrow.md</p>
+  <p>Yesterday&rsquo;s dossier corrects the lead item it was built from: Notion&rsquo;s &ldquo;more than half of users never open their inbox&rdquo; claim traces to a single two-post X thread, and all thirteen outlets the digest counted as corroboration cite that same post rather than an independent source &mdash; no denominator or definition has ever been published anywhere, and Notion&rsquo;s own help article stating the reason now dead-links in every locale tested.</p>
+  <p>Retiring a manual surface once an agent absorbs it is a routine, well-evidenced move elsewhere, but Notion is unusual in publishing a figure for it at all, and the figure doesn&rsquo;t hold up to scrutiny. The 1983 aviation-automation literature (Bainbridge) already named this exact pattern &mdash; people stop watching a control that rarely fails &mdash; as a design problem to solve, not proof a display was unneeded. The replacement setting ships a &ldquo;Require confirmation&rdquo; toggle whose off-state matches the least-supervised level on a standard automation scale.</p>
+  <p class="dossier-path">dossiers/2026-12-02-thirteen-outlets-carried-one-x-post-the-denominator-was-never-published-and-bainbridge-named-the-telemetry-in-1983.md</p>
 </div>
 
 <h2>Needs your answer</h2>
@@ -178,28 +178,28 @@
 <h2>Run notes</h2>
 
 <div class="item note">
-  <p><strong>Lane outcomes:</strong> practice placed 2 of today&rsquo;s 5 slots, interaction placed 2, ambient placed 1. The capability lane produced zero items in today&rsquo;s top 5 despite four submissions surviving verification cleanly &mdash; all four ranked below the cap this cycle, crowded out by rank, not killed on the merits.</p>
-  <p><strong>Source-link gap, flagged for the monthly audit:</strong> four of today&rsquo;s five published items (1, 2, 4, 5) carry no literal source URL in this run&rsquo;s verification report, despite each having been read in full via raw fetch rather than a summarizing tool. Rather than invent a link, each item above is published with full citation detail (author, outlet or venue, and date) so it can still be located independently, and the gap itself is on record here.</p>
+  <p><strong>Lane outcomes:</strong> interaction placed 2 of today&rsquo;s 5 slots, ambient placed 2, practice placed 1. The capability lane produced zero items in today&rsquo;s top 5 despite submitting four and surviving all four cleanly &mdash; all four ranked below the cap this cycle, crowded out by rank, not killed on the merits.</p>
+  <p><strong>Lane-tier judgment call:</strong> item 1 is published in an economics venue rather than one of the interaction lane&rsquo;s usual HCI venues. The stretch was accepted &mdash; the finding itself is squarely an interaction-design question regardless of where it ran.</p>
   <p>Verified but below today&rsquo;s five-item cap (not to be resubmitted unchanged):</p>
   <ul>
-    <li>&ldquo;Walking with Robots&rdquo; &mdash; a CHI &rsquo;26 robot-airport ethnography naming &ldquo;socially-aware movement&rdquo; as a design space distinct from collision avoidance &mdash; ambient</li>
-    <li>EnterpriseSim &mdash; zero of seven agent models pass a concurrent security-patch race unguarded; the top model&rsquo;s pass rate drops from 95% to 65% under realistic distraction &mdash; capability</li>
-    <li>A versioned-representation agent-progress display beating periodic activity summaries for returning-user sensemaking (N=34) &mdash; interaction</li>
-    <li>A Japanese professional-body survey finding generative-AI attitudes split roughly 76% negative among manga artists versus 61% positive among web designers &mdash; practice</li>
-    <li>VisionClaw &mdash; a deployed always-on smart-glasses agent shipping reactive-only by design, deferring calibrated interruption &mdash; ambient</li>
-    <li>RectifyFlow &mdash; cutting cloud API cost 2.5x/2.1x while retaining 94.6%/91.8% of cloud-only performance &mdash; capability</li>
-    <li>AI-disclosed work getting less review scrutiny unless a creator&rsquo;s effort is made independently visible (N=13,614 pull requests) &mdash; interaction</li>
-    <li>On-phone speech transcription at real-time factor 0.026&ndash;0.075, up to 403x on Apple Neural Engine, across 25 languages &mdash; capability</li>
-    <li>A preregistered 92-person study finding cumulative displays beat heatmaps for reading machine-learning interaction effects &mdash; interaction</li>
-    <li>A vendor&rsquo;s own measured comparison of a documentation file against an MCP server and an agent skill &mdash; the file lost on tokens by about 92% but won on portability &mdash; practice</li>
-    <li>SWAN &mdash; hiding 85.7% of serial tool-call wait time on a coding-agent benchmark via lossless speculative tool execution &mdash; capability</li>
-    <li>A named status-message grammar for agentic AI progress surfaces, conceptual only, no artifact or evaluation behind it &mdash; practice</li>
+    <li>WorkOS Airlock &mdash; an approval binds to the exact call, not the intent; a changed send needs a new policy decision &mdash; practice</li>
+    <li>A published on-device speedup number turns out to be a measurement of one implementation on one machine, not a transferable spec (arXiv:2612.01766) &mdash; capability</li>
+    <li>Maggie Appleton of GitHub Next, on the Tessl Podcast: coding-agent boundary objects serve the agent, not the human who has to read them &mdash; practice</li>
+    <li>AgOS &mdash; an NPU-routed, OS-integrated on-device agent cutting latency 1.8x and raising task success from 57% to 71% on a consumer AI PC (arXiv:2612.02758) &mdash; capability</li>
+    <li>HeadMem &mdash; a model&rsquo;s own attention heads compressed into memory at 290x less footprint than a standard KV cache, beating RAG at 128k tokens (arXiv:2611.41395) &mdash; capability</li>
+    <li>Liquid AI&rsquo;s LFM3 &mdash; a 256K-token on-device context window where only a quarter of layers pay the growing-cache memory cost (arXiv:2612.00514) &mdash; capability</li>
+    <li>Walking flattens a companion robot&rsquo;s attention-checking pattern &mdash; the stationary-conversation gaze model doesn&rsquo;t transfer to a robot that walks beside you (ヒューマンインタフェース学会論文誌 Vol.28 No.4) &mdash; ambient</li>
+    <li>People accept AI-drafted sharing messages but resist AI-drafted replies, because a reply is expected to carry the responder&rsquo;s own view (arXiv:2612.03478) &mdash; interaction</li>
   </ul>
-  <p><strong>No kills this run.</strong> All items verified survived full-fetch, with in-place figure corrections carried into the published items above (notably Notion&rsquo;s 17-month figure) rather than treated as kills.</p>
-  <p><strong>Questions:</strong> three shown above remain open; two more are open in the full version. None are past the 14-day expiry (the oldest turns 14 days old today, not yet 15). No new question added this run &mdash; the channel was already at its five-open cap.</p>
+  <p><strong>Kills worth attention:</strong> two of researcher-interaction&rsquo;s five submissions today were exact-content duplicates already in the corpus &mdash; its own #1 and #2 ranked items, the worst-placed instance of this defect on record. One (a twelve-point human-oversight framework mapping AI-oversight work onto the SMART model of work design, arXiv:2510.19512) duplicates a finding already covered in depth in <code>dossiers/2026-10-18-the-loop-was-withheld-not-absent.md</code>, including the authors&rsquo; own disclaimer the resubmission dropped. The other (trust-adaptive explanations cutting inappropriate reliance by up to 38%, arXiv:2502.13321) is the identical paper already published as <code>archive/2026-09-09.md</code> #2. Separately, researcher-practice resubmitted Thoughtworks Technology Radar Vol. 35&rsquo;s &ldquo;agent skill cognitive surrender&rdquo; entry verbatim-identical to one already published nine days earlier in <code>daily/2026-11-24.md</code> #7 &mdash; a named kill-ledger defect its own notes flagged as a source-concentration risk without catching the literal resubmission. Ink &amp; Switch&rsquo;s Keyhive post on revocation design was killed separately, for relevance stretched past what the source (which never mentions AI) actually supports.</p>
+  <p><strong>Systemic flag, for the monthly audit:</strong> this is now the third documented cycle (2026-11-18, -25, -28 already on record) where a lane&rsquo;s own kill-ledger self-check misses an already-corpus&rsquo;d duplicate &mdash; today it was researcher-interaction&rsquo;s turn, on its own top-ranked item.</p>
+  <p><strong>Questions:</strong> three shown above remain open; two more (2026-11-25, 2026-12-02) are open in the full version. No new question added this run &mdash; the channel was already at its five-open cap, and nothing in today&rsquo;s material would otherwise have cleared the bar for one.</p>
   <p>Kill ledger:</p>
   <ul>
-    <li>(none &mdash; zero kills this run)</li>
+    <li>KILLED 2026-12-03 &mdash; Twelve human-oversight design considerations derived by mapping AI-oversight work onto the SMART model of work design &mdash; <a href="https://arxiv.org/abs/2510.19512">arxiv.org/abs/2510.19512</a> &mdash; duplicate-of-dossier</li>
+    <li>KILLED 2026-12-03 &mdash; Trust-adaptive explanations cut inappropriate reliance on AI assistance by up to 38% in a controlled study &mdash; <a href="https://arxiv.org/abs/2502.13321">arxiv.org/abs/2502.13321</a> &mdash; duplicate-of-digest</li>
+    <li>KILLED 2026-12-03 &mdash; Ink &amp; Switch&rsquo;s Keyhive: revocation never deletes &mdash; it adds a signed statement that reaches backward in time &mdash; <a href="https://www.inkandswitch.com/keyhive/notebook/08/">inkandswitch.com/keyhive/notebook/08</a> &mdash; generic-relevance / over-stretched-inference</li>
+    <li>KILLED 2026-12-03 &mdash; Thoughtworks Technology Radar Vol. 35 names &ldquo;agent skill cognitive surrender&rdquo; as an antipattern &mdash; <a href="https://www.thoughtworks.com/radar/techniques/agent-skill-cognitive-surrender">thoughtworks.com/radar/techniques/agent-skill-cognitive-surrender</a> &mdash; duplicate-of-digest, kill-ledger-defect resubmission</li>
   </ul>
 </div>
 
