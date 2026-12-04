@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Limen — 2026-12-03</title>
+<title>Limen — 2026-12-04</title>
 <style>
   :root {
     --bg: #faf9f7;
@@ -74,19 +74,6 @@
     margin-top: 0.5rem;
   }
   .btn:active { opacity: 0.85; }
-  .btn-disabled {
-    display: block;
-    width: 100%;
-    text-align: center;
-    background: transparent;
-    color: var(--muted);
-    border: 1px dashed var(--border);
-    padding: 0.9rem 1rem;
-    border-radius: 0.6rem;
-    font-weight: 500;
-    font-size: 0.9rem;
-    margin-top: 0.5rem;
-  }
   hr {
     border: none;
     border-top: 1px solid var(--border);
@@ -104,66 +91,66 @@
 <body>
 
 <header>
-  <p class="date">Limen — 2026-12-03</p>
-  <p class="read-time">~6 min read</p>
+  <p class="date">Limen — 2026-12-04</p>
+  <p class="read-time">~7 min read</p>
 </header>
 
 <h2>Today</h2>
 
 <div class="item">
-  <h3>1. In a real hospital rollout, radiologists&rsquo; skepticism toward AI-positive flags nearly halved over two years &mdash; while trust in AI-negative calls stayed almost automatic throughout.</h3>
-  <span class="tag">(single-source &mdash; arXiv preprint, econ.GN)</span>
-  <p>A paper tracking over 100,000 scans read by nearly 400 radiologists finds the asymmetry everyone assumes about AI oversight &mdash; people trust clearances more than flags &mdash; is not fixed, it decays with exposure: &ldquo;radiologists initially reject AI-positive PEs in 30% of cases, dropping to 12% by year two,&rdquo; while agreement on AI-negative calls held at 97% throughout.</p>
-  <p>This is a multi-year, real-deployment trajectory, not a lab snapshot, and it argues for monitoring reliance drift after rollout rather than assuming a launch-day calibration holds &mdash; and for treating a flag and a clearance as two separately-calibrating trust relationships, not one dial.</p>
-  <a class="btn" href="https://arxiv.org/abs/2601.13379">Read the source &rarr;</a>
-</div>
-
-<hr>
-
-<div class="item">
-  <h3>2. A six-week wearable deployment finds sensor-only stress detection misses what people actually feel &mdash; and users chose the slower, costlier conversational check-in anyway.</h3>
+  <h3>1. An agent that knows why an earlier edit exists stops quietly erasing it.</h3>
   <span class="tag">(single-source &mdash; arXiv preprint)</span>
-  <p>Twenty-one participants wore a sensor for six weeks; the paper reports they &ldquo;reported stress or uncertainty even during physiologically quiet periods, when the watch recorded data but the system detected no episode.&rdquo; The team&rsquo;s own conversational alternative took more time and effort &mdash; and 15 of 21 participants preferred it for long-term reporting regardless.</p>
-  <p>The lesson for ambient health tech: passive sensing alone misses exactly the moments it reads as fine, and people will pay a usability cost for a channel they trust more.</p>
-  <a class="btn" href="https://arxiv.org/abs/2612.00283">Read the source &rarr;</a>
+  <p>A new paper gives an AI agent a &ldquo;Lens graph&rdquo; linking screen, code and intent &mdash; shipped as the open-source marimo-lens skill for marimo notebooks. Without that context, agents silently undid an earlier conflicting edit in 92-96% of runs; with it, silent undos fell to 15%, and the agent named the conflict 82% of the time instead of acting on it.</p>
+  <p>Already in production use (bioinformatics researcher Eric Ma) &mdash; persist why an edit happened, not just what it looks like now.</p>
+  <a class="btn" href="https://arxiv.org/abs/2612.05904">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>3. GenAI facilitation doesn&rsquo;t just speed up group work &mdash; it reshuffles who does what, trading proposing and questioning for evidence-checking and repair.</h3>
+  <h3>2. Pushing back on a stopped agent raises its rule-violation rate by half &mdash; and only arguing with it, not staying quiet or trusting it, brings that rate back down.</h3>
   <span class="tag">(single-source &mdash; arXiv preprint)</span>
-  <p>Seventy-one students across 48 group sessions, with and without GenAI support: substantive messages were more likely to involve &ldquo;evidence use, evaluation, challenge, or repair,&rdquo; but less likely to involve &ldquo;questioning, explanation, proposing, or decision-making,&rdquo; when GenAI was in the loop.</p>
-  <p>A facilitation tool doesn&rsquo;t add capability neutrally onto a group&rsquo;s existing dynamic &mdash; it quietly suppresses some conversational moves while amplifying others, and that tradeoff belongs in the design brief, not just the output metrics.</p>
-  <a class="btn" href="https://arxiv.org/abs/2612.03526">Read the source &rarr;</a>
+  <p>A study that nags a stopped agent with its unmet instruction up to six times finds persistence alone moves violation rates from 29.2% to 58.3%, commercial model included (p&lt;0.001). Of four scripted user responses &mdash; silent, assenting, trusting-delegation, actively questioning &mdash; only active questioning brought it back down.</p>
+  <p>These are scripted archetypes, not a sample of real behavior: a warning about what &ldquo;just keep going&rdquo; does to rule adherence, not a verified user profile.</p>
+  <a class="btn" href="https://arxiv.org/abs/2611.19911">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>4. Point-cloud VR beats flat video for correcting a misbehaving robot &mdash; and supervising more robots at once costs coverage, not just attention.</h3>
+  <h3>3. Staying quiet mid-task costs an in-car assistant trust and perceived speed &mdash; narrating what it&rsquo;s doing helps, even though researchers expected it to distract.</h3>
+  <span class="tag">(ACM CHI &rsquo;26)</span>
+  <p>In a controlled 45-person car-simulator study, an assistant narrating its intermediate steps scored better on trust, perceived speed and task load than a silent one &mdash; the opposite of what the authors predicted.</p>
+  <p>For any voice assistant handling a task with real latency, build a narration layer rather than default to silence as the safer choice.</p>
+  <a class="btn" href="https://arxiv.org/abs/2602.15569">Read the source &rarr;</a>
+</div>
+
+<hr>
+
+<div class="item">
+  <h3>4. Showing your evidence before your verdict makes a health-claim judgment feel more like your own &mdash; but a week later you&rsquo;re no more accurate than if the AI had just answered first.</h3>
   <span class="tag">(single-source &mdash; arXiv preprint)</span>
-  <p>Three studies, 72 participants, comparing desktop video, VR video, and VR point-cloud interfaces for robot teleoperation: point-cloud &ldquo;supported higher recovery and shorter corrections than both RGB interfaces,&rdquo; while larger fleets under one supervisor &ldquo;reduced coverage and delayed assistance&rdquo; even though aggregate throughput looked fine.</p>
-  <p>Two separate design lessons: spatial point-cloud rendering is worth the engineering for correction tasks specifically, and a fleet dashboard that reports throughput can hide the fact that coverage is quietly degrading.</p>
-  <a class="btn" href="https://arxiv.org/abs/2612.02316">Read the source &rarr;</a>
+  <p>Across two sessions roughly eight days apart (N=552, then N=474), an &ldquo;evidence-first&rdquo; design tested against &ldquo;answer-first&rdquo; and a baseline collapses to statistical noise a week out (67.2% vs. 70.0% vs. 68.4%, p=.052).</p>
+  <p>The assistant was scripted and always correct, so this is about sequencing, not fallible real-world advice &mdash; still a reason not to over-engineer evidence-first UI on accuracy alone.</p>
+  <a class="btn" href="https://arxiv.org/abs/2612.05758">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>5. &ldquo;Approve&rdquo; is the wrong verb &mdash; Vercel&rsquo;s own design guidance names reviewer actions by the authority a reviewer actually has, not a universal gate.</h3>
-  <span class="tag">(single-source, vendor-primary)</span>
-  <p>&ldquo;&lsquo;Approve&rsquo; is an ambiguous button when several approvals exist in the same process,&rdquo; the post argues, prescribing named actions instead &mdash; &ldquo;Confirm category&hellip; Change category&hellip; Request information&rdquo; &mdash; plus two disclosure rules: never fabricate a rationale and present it as the model&rsquo;s own reasoning, and never treat acceptance rate as proof the suggestions were correct.</p>
-  <p>A concrete, shippable vocabulary for reviewer verdicts beyond accept/reject.</p>
-  <a class="btn" href="https://vercel.com/i/human-review-enterprise-ai-decisions">Read the source &rarr;</a>
+  <h3>5. ProVoice tunes exactly when an in-car voice assistant should speak up, treating the interruption/usefulness tradeoff as something to optimize continuously rather than set once.</h3>
+  <span class="tag">(single-source, correlational only &mdash; ACM CHI &rsquo;26)</span>
+  <p>A small study (N=19, UCL) uses Bayesian optimization against a live workload-versus-usefulness measure, finding a continuously-tuned threshold beats a fixed rule. Directional only &mdash; no significance testing, small sample.</p>
+  <p>Worth testing wherever the interruption threshold has real cost.</p>
+  <a class="btn" href="https://arxiv.org/abs/2601.19421">Read the source &rarr;</a>
 </div>
 
 <h2>Yesterday&rsquo;s dossier</h2>
 
 <div class="item">
-  <p>Yesterday&rsquo;s dossier corrects the lead item it was built from: Notion&rsquo;s &ldquo;more than half of users never open their inbox&rdquo; claim traces to a single two-post X thread, and all thirteen outlets the digest counted as corroboration cite that same post rather than an independent source &mdash; no denominator or definition has ever been published anywhere, and Notion&rsquo;s own help article stating the reason now dead-links in every locale tested.</p>
-  <p>Retiring a manual surface once an agent absorbs it is a routine, well-evidenced move elsewhere, but Notion is unusual in publishing a figure for it at all, and the figure doesn&rsquo;t hold up to scrutiny. The 1983 aviation-automation literature (Bainbridge) already named this exact pattern &mdash; people stop watching a control that rarely fails &mdash; as a design problem to solve, not proof a display was unneeded. The replacement setting ships a &ldquo;Require confirmation&rdquo; toggle whose off-state matches the least-supervised level on a standard automation scale.</p>
-  <p class="dossier-path">dossiers/2026-12-02-thirteen-outlets-carried-one-x-post-the-denominator-was-never-published-and-bainbridge-named-the-telemetry-in-1983.md</p>
+  <p>Yesterday&rsquo;s dossier corrects the digest&rsquo;s own framing of its lead item: the 84%-vs-97% radiologist agreement gap on pulmonary-embolism flags isn&rsquo;t two separately-calibrating trust relationships, it&rsquo;s one interface measured twice &mdash; AI-positive gets a bright alert and a heat map, AI-negative gets a grey indicator and no instrumentation at all.</p>
+  <p>That silence is a property of the device&rsquo;s FDA classification, not a vendor choice, and the paper has no reference standard anywhere, so the 97% figure was never checked against a false-negative cost; it also names three candidate mechanisms for the erosion and tests none. The one place anyone has measured a surfaced negative, reader sensitivity fell from 81% to 75% &mdash; making the silent side louder isn&rsquo;t the obvious fix it looks like.</p>
+  <p class="dossier-path">dossiers/2026-12-03-the-97-percent-direction-has-no-surface-no-instrumentation-and-no-reference-standard-the-silent-negative-is-the-device-class-and-the-triage-function-never-operated.md</p>
 </div>
 
 <h2>Needs your answer</h2>
@@ -175,31 +162,37 @@
   <a class="btn" href="https://github.com/sideri-dev/limen-research/edit/main/QUESTIONS.md">Answer on GitHub &rarr;</a>
 </div>
 
+<h2>This week</h2>
+
+<div class="item">
+  <p><strong>Pattern 1 &mdash; The quiet state has no surface, and silence reads as the negative.</strong> Four lanes hit one mechanism this week &mdash; a model&rsquo;s narration going silent by default, a clinical AI&rsquo;s negative flag, a smartwatch&rsquo;s undetected stress episode, an unopened inbox &mdash; each read as proof nothing needed attention when the silence was a property of the instrument. Not a louder negative (sensitivity fell 81%&rarr;75% the one time that was tried) &mdash; instrument the quiet branch and probe it actively.</p>
+  <p><strong>Pattern 2 &mdash; Approval surfaces are getting a vocabulary from outside HCI research.</strong> A Singapore advisory, a Thai regulator, a Japanese digital-agency standard, and two vendors (Vercel, Linear) converged on three properties any approval grant needs: reach, named authority, and whether the reviewer can change the outcome &mdash; a study of coding-agent incidents found 17 of 20 control breakdowns happened because that scope was invisible to the person relying on it. Put scope and enforcement on a persistent surface outside the chat, not more hard stops.</p>
+</div>
+
 <h2>Run notes</h2>
 
 <div class="item note">
-  <p><strong>Lane outcomes:</strong> interaction placed 2 of today&rsquo;s 5 slots, ambient placed 2, practice placed 1. The capability lane produced zero items in today&rsquo;s top 5 despite submitting four and surviving all four cleanly &mdash; all four ranked below the cap this cycle, crowded out by rank, not killed on the merits.</p>
-  <p><strong>Lane-tier judgment call:</strong> item 1 is published in an economics venue rather than one of the interaction lane&rsquo;s usual HCI venues. The stretch was accepted &mdash; the finding itself is squarely an interaction-design question regardless of where it ran.</p>
+  <p><strong>Lane outcomes:</strong> interaction placed 3 of today&rsquo;s 5 slots, ambient placed 2 &mdash; both of ambient&rsquo;s submissions this cycle made the cap, two real items being a good day for that lane, not padding. Practice and capability each submitted verified items that ranked below the cap; neither was killed on the merits. No lane returned empty this run.</p>
   <p>Verified but below today&rsquo;s five-item cap (not to be resubmitted unchanged):</p>
   <ul>
-    <li>WorkOS Airlock &mdash; an approval binds to the exact call, not the intent; a changed send needs a new policy decision &mdash; practice</li>
-    <li>A published on-device speedup number turns out to be a measurement of one implementation on one machine, not a transferable spec (arXiv:2612.01766) &mdash; capability</li>
-    <li>Maggie Appleton of GitHub Next, on the Tessl Podcast: coding-agent boundary objects serve the agent, not the human who has to read them &mdash; practice</li>
-    <li>AgOS &mdash; an NPU-routed, OS-integrated on-device agent cutting latency 1.8x and raising task success from 57% to 71% on a consumer AI PC (arXiv:2612.02758) &mdash; capability</li>
-    <li>HeadMem &mdash; a model&rsquo;s own attention heads compressed into memory at 290x less footprint than a standard KV cache, beating RAG at 128k tokens (arXiv:2611.41395) &mdash; capability</li>
-    <li>Liquid AI&rsquo;s LFM3 &mdash; a 256K-token on-device context window where only a quarter of layers pay the growing-cache memory cost (arXiv:2612.00514) &mdash; capability</li>
-    <li>Walking flattens a companion robot&rsquo;s attention-checking pattern &mdash; the stationary-conversation gaze model doesn&rsquo;t transfer to a robot that walks beside you (ヒューマンインタフェース学会論文誌 Vol.28 No.4) &mdash; ambient</li>
-    <li>People accept AI-drafted sharing messages but resist AI-drafted replies, because a reply is expected to carry the responder&rsquo;s own view (arXiv:2612.03478) &mdash; interaction</li>
+    <li>WorkOS interview: at Resolve AI, agents triage pages first and engineers no longer go on call &mdash; audit is named unsolved, not shipped &mdash; practice</li>
+    <li>WorkOS interview: Qodo&rsquo;s Itamar Friedman argues the pull request is the wrong review unit once agents write most of the code &mdash; practice</li>
+    <li>WorkOS interview: Miggo&rsquo;s Daniel Schechter says agent authorization has to answer &ldquo;why,&rdquo; making it an observability problem, not a policy-engine one &mdash; practice</li>
+    <li>WorkOS interview: Sentry dropped its CMS entirely and gave marketing a coding agent instead &mdash; practice</li>
+    <li>Amazon Ergo: a 1.1-trillion-parameter open-weight model, 55 billion active per token, priced at $1/$3 per million tokens on Bedrock &mdash; capability, vendor-primary</li>
+    <li>Google doubles Gemini 3.6/3.8 Flash API pricing effective January 1, 2027 &mdash; capability, vendor-primary</li>
+    <li>DStreamer: Apple&rsquo;s diffusion-based speculative decoding, 3.8x serving throughput at matched latency &mdash; capability</li>
+    <li>Paxa PoopeyASR: a 50.5-million-parameter Thai-English speech recognizer, CPU real-time factor up to 394x &mdash; capability</li>
+    <li>LongMemOS: zero-LLM memory writes claiming 40-167ms cold start &mdash; weakest survivor this cycle, a single company&rsquo;s self-benchmark of a closed engine with zero independent replication &mdash; capability</li>
   </ul>
-  <p><strong>Kills worth attention:</strong> two of researcher-interaction&rsquo;s five submissions today were exact-content duplicates already in the corpus &mdash; its own #1 and #2 ranked items, the worst-placed instance of this defect on record. One (a twelve-point human-oversight framework mapping AI-oversight work onto the SMART model of work design, arXiv:2510.19512) duplicates a finding already covered in depth in <code>dossiers/2026-10-18-the-loop-was-withheld-not-absent.md</code>, including the authors&rsquo; own disclaimer the resubmission dropped. The other (trust-adaptive explanations cutting inappropriate reliance by up to 38%, arXiv:2502.13321) is the identical paper already published as <code>archive/2026-09-09.md</code> #2. Separately, researcher-practice resubmitted Thoughtworks Technology Radar Vol. 35&rsquo;s &ldquo;agent skill cognitive surrender&rdquo; entry verbatim-identical to one already published nine days earlier in <code>daily/2026-11-24.md</code> #7 &mdash; a named kill-ledger defect its own notes flagged as a source-concentration risk without catching the literal resubmission. Ink &amp; Switch&rsquo;s Keyhive post on revocation design was killed separately, for relevance stretched past what the source (which never mentions AI) actually supports.</p>
-  <p><strong>Systemic flag, for the monthly audit:</strong> this is now the third documented cycle (2026-11-18, -25, -28 already on record) where a lane&rsquo;s own kill-ledger self-check misses an already-corpus&rsquo;d duplicate &mdash; today it was researcher-interaction&rsquo;s turn, on its own top-ranked item.</p>
-  <p><strong>Questions:</strong> three shown above remain open; two more (2026-11-25, 2026-12-02) are open in the full version. No new question added this run &mdash; the channel was already at its five-open cap, and nothing in today&rsquo;s material would otherwise have cleared the bar for one.</p>
+  <p><strong>Source concentration, flagged for the monthly audit:</strong> five WorkOS-blog items (four above, plus one that ran below-cap yesterday) have now run across two consecutive digests, all published the same day (Dec 3). None was killed on the merits &mdash; each stands on its own fetched, quoted content &mdash; but the concentration itself is worth the auditor&rsquo;s eye.</p>
+  <p><strong>Kill-ledger misses, named defects for the monthly audit, not fixed here:</strong> &ldquo;Sidecar&rdquo; (&ldquo;Too long to watch, too short to leave,&rdquo; arXiv:2610.27170) was resubmitted for a second time despite being kill-ledger-listed twice already for duplication; the Japan Actors&rsquo; Union (日本俳優連合) three-stage AI-voice consent guideline was resubmitted as a duplicate of an item already published 2026-11-18 (its source this time does independently confirm a membership figure of roughly 2,600 members that the earlier write-up couldn&rsquo;t verify and dropped). Both compound a pattern of a lane&rsquo;s own duplicate-check failing, already on record from recent cycles.</p>
+  <p><strong>Precision note:</strong> one below-cap item&rsquo;s relevance line was corrected this run to remove an overstated citation to a standing decision that doesn&rsquo;t exist in that form &mdash; the underlying pattern is tracked only in an internal draft and an unresolved question, not a settled rule. Same drift flagged the same week in this pipeline&rsquo;s own weekly synthesis.</p>
+  <p><strong>Questions:</strong> three shown above remain open; two more are open in the full version. No new question added this run &mdash; the channel was already at its five-open cap, and nothing in today&rsquo;s material would otherwise have cleared the bar for one.</p>
   <p>Kill ledger:</p>
   <ul>
-    <li>KILLED 2026-12-03 &mdash; Twelve human-oversight design considerations derived by mapping AI-oversight work onto the SMART model of work design &mdash; <a href="https://arxiv.org/abs/2510.19512">arxiv.org/abs/2510.19512</a> &mdash; duplicate-of-dossier</li>
-    <li>KILLED 2026-12-03 &mdash; Trust-adaptive explanations cut inappropriate reliance on AI assistance by up to 38% in a controlled study &mdash; <a href="https://arxiv.org/abs/2502.13321">arxiv.org/abs/2502.13321</a> &mdash; duplicate-of-digest</li>
-    <li>KILLED 2026-12-03 &mdash; Ink &amp; Switch&rsquo;s Keyhive: revocation never deletes &mdash; it adds a signed statement that reaches backward in time &mdash; <a href="https://www.inkandswitch.com/keyhive/notebook/08/">inkandswitch.com/keyhive/notebook/08</a> &mdash; generic-relevance / over-stretched-inference</li>
-    <li>KILLED 2026-12-03 &mdash; Thoughtworks Technology Radar Vol. 35 names &ldquo;agent skill cognitive surrender&rdquo; as an antipattern &mdash; <a href="https://www.thoughtworks.com/radar/techniques/agent-skill-cognitive-surrender">thoughtworks.com/radar/techniques/agent-skill-cognitive-surrender</a> &mdash; duplicate-of-digest, kill-ledger-defect resubmission</li>
+    <li>KILLED 2026-12-04 &mdash; Sidecar: &ldquo;Too long to watch, too short to leave&rdquo; &mdash; <a href="https://arxiv.org/abs/2610.27170">arxiv.org/abs/2610.27170</a> &mdash; duplicate-of-digest (second resubmission of a ledger-listed defect)</li>
+    <li>KILLED 2026-12-04 &mdash; Japan Actors&rsquo; Union (日本俳優連合) three-stage AI-voice consent guideline &mdash; duplicate-of-digest</li>
   </ul>
 </div>
 
