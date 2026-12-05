@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Limen — 2026-12-04</title>
+<title>Limen — 2026-12-05</title>
 <style>
   :root {
     --bg: #faf9f7;
@@ -91,108 +91,122 @@
 <body>
 
 <header>
-  <p class="date">Limen — 2026-12-04</p>
-  <p class="read-time">~7 min read</p>
+  <p class="date">Limen — 2026-12-05</p>
+  <p class="read-time">~6 min read</p>
 </header>
 
 <h2>Today</h2>
 
 <div class="item">
-  <h3>1. An agent that knows why an earlier edit exists stops quietly erasing it.</h3>
+  <h3>1. Routing human review by an AI annotator&rsquo;s own confidence reaches human accuracy at 30% less human time.</h3>
   <span class="tag">(single-source &mdash; arXiv preprint)</span>
-  <p>A new paper gives an AI agent a &ldquo;Lens graph&rdquo; linking screen, code and intent &mdash; shipped as the open-source marimo-lens skill for marimo notebooks. Without that context, agents silently undid an earlier conflicting edit in 92-96% of runs; with it, silent undos fell to 15%, and the agent named the conflict 82% of the time instead of acting on it.</p>
-  <p>Already in production use (bioinformatics researcher Eric Ma) &mdash; persist why an edit happened, not just what it looks like now.</p>
-  <a class="btn" href="https://arxiv.org/abs/2612.05904">Read the source &rarr;</a>
+  <p>8 AI agents against 4 expert annotators on 947 medical-image segmentation targets: the best agent falls short (0.669 vs. 0.716 Dice), but its confidence predicts its errors well enough that redoing only the low-confidence masks reaches full human accuracy at 30% less time.</p>
+  <p>Route review effort by the model&rsquo;s own confidence, not uniform re-checking.</p>
+  <a class="btn" href="https://arxiv.org/abs/2612.04626">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>2. Pushing back on a stopped agent raises its rule-violation rate by half &mdash; and only arguing with it, not staying quiet or trusting it, brings that rate back down.</h3>
+  <h3>2. Gemini 4 Argon retires into Carbon on December 15 &mdash; the pinned ID that looked cheaper last month won&rsquo;t exist by then.</h3>
+  <span class="tag">(update &mdash; vendor-primary)</span>
+  <p>The Carbon/Argon price doubling already ran here (Dec 1, $4/$20 up from intro pricing). New: Google&rsquo;s own changelog confirms Argon stops being selectable from December 15 and reroutes to Carbon at Carbon&rsquo;s price.</p>
+  <p>A pinned model string is provisional against the vendor&rsquo;s own deprecation calendar, not a stable contract.</p>
+  <a class="btn" href="https://aistudio.google.com/docs/pricing">Read the source &rarr;</a>
+</div>
+
+<hr>
+
+<div class="item">
+  <h3>3. A reconstructed goal-tree beats the raw action log for showing what an agent did, and the gap grows where it matters most.</h3>
   <span class="tag">(single-source &mdash; arXiv preprint)</span>
-  <p>A study that nags a stopped agent with its unmet instruction up to six times finds persistence alone moves violation rates from 29.2% to 58.3%, commercial model included (p&lt;0.001). Of four scripted user responses &mdash; silent, assenting, trusting-delegation, actively questioning &mdash; only active questioning brought it back down.</p>
-  <p>These are scripted archetypes, not a sample of real behavior: a warning about what &ldquo;just keep going&rdquo; does to rule adherence, not a verified user profile.</p>
-  <a class="btn" href="https://arxiv.org/abs/2611.19911">Read the source &rarr;</a>
+  <p>14 regular agent users blind-judged trees built by six LLMs against 142 of their own sessions: 78.7% found the tree helpful, rising to 86.8% past 450 actions.</p>
+  <p>Build an agent-progress surface as a goal hierarchy, not a chronological log.</p>
+  <a class="btn" href="https://arxiv.org/abs/2612.05953">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>3. Staying quiet mid-task costs an in-car assistant trust and perceived speed &mdash; narrating what it&rsquo;s doing helps, even though researchers expected it to distract.</h3>
-  <span class="tag">(ACM CHI &rsquo;26)</span>
-  <p>In a controlled 45-person car-simulator study, an assistant narrating its intermediate steps scored better on trust, perceived speed and task load than a silent one &mdash; the opposite of what the authors predicted.</p>
-  <p>For any voice assistant handling a task with real latency, build a narration layer rather than default to silence as the safer choice.</p>
-  <a class="btn" href="https://arxiv.org/abs/2602.15569">Read the source &rarr;</a>
+  <h3>4. Meta&rsquo;s own account of pulling Muse Image names the gap a consent control has to close: building a control and having it be legible to the people it governs are different problems.</h3>
+  <span class="tag">(practice &mdash; shipped and withdrawn)</span>
+  <p>Muse Image let anyone @-mention a public Instagram account to generate images referencing them, with no notification sent. After CAA and other talent agencies objected, Meta killed it, writing the feature &ldquo;missed the mark.&rdquo;</p>
+  <p>A consent mechanism referencing someone&rsquo;s identity needs validation from the third party it protects, not just the user.</p>
+  <a class="btn" href="https://www.engadget.com/2212843/meta-deactivates-muse-image-public-instagram-post-ai-images">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>4. Showing your evidence before your verdict makes a health-claim judgment feel more like your own &mdash; but a week later you&rsquo;re no more accurate than if the AI had just answered first.</h3>
-  <span class="tag">(single-source &mdash; arXiv preprint)</span>
-  <p>Across two sessions roughly eight days apart (N=552, then N=474), an &ldquo;evidence-first&rdquo; design tested against &ldquo;answer-first&rdquo; and a baseline collapses to statistical noise a week out (67.2% vs. 70.0% vs. 68.4%, p=.052).</p>
-  <p>The assistant was scripted and always correct, so this is about sequencing, not fallible real-world advice &mdash; still a reason not to over-engineer evidence-first UI on accuracy alone.</p>
-  <a class="btn" href="https://arxiv.org/abs/2612.05758">Read the source &rarr;</a>
-</div>
-
-<hr>
-
-<div class="item">
-  <h3>5. ProVoice tunes exactly when an in-car voice assistant should speak up, treating the interruption/usefulness tradeoff as something to optimize continuously rather than set once.</h3>
-  <span class="tag">(single-source, correlational only &mdash; ACM CHI &rsquo;26)</span>
-  <p>A small study (N=19, UCL) uses Bayesian optimization against a live workload-versus-usefulness measure, finding a continuously-tuned threshold beats a fixed rule. Directional only &mdash; no significance testing, small sample.</p>
-  <p>Worth testing wherever the interruption threshold has real cost.</p>
-  <a class="btn" href="https://arxiv.org/abs/2601.19421">Read the source &rarr;</a>
+  <h3>5. A 2.5B-active, half-million-token-context model built explicitly for phones just shipped, resetting what &ldquo;on-device agent context&rdquo; means.</h3>
+  <span class="tag">(vendor-primary &mdash; OpenBMB MiniCPM5-15B-A2.5B)</span>
+  <p>MiniCPM5-15B-A2.5B activates 2.5 of its 15 billion parameters per token (vendor&rsquo;s own card, correcting a secondary source&rsquo;s 2.8B), runs a 524,288-token default window, Apache-2.0, built for native on-device agents.</p>
+  <p>Substantially more persistent working context, no network round-trip or per-token cost, than anything in this class before.</p>
+  <a class="btn" href="https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B">Read the source &rarr;</a>
 </div>
 
 <h2>Yesterday&rsquo;s dossier</h2>
 
 <div class="item">
-  <p>Yesterday&rsquo;s dossier corrects the digest&rsquo;s own framing of its lead item: the 84%-vs-97% radiologist agreement gap on pulmonary-embolism flags isn&rsquo;t two separately-calibrating trust relationships, it&rsquo;s one interface measured twice &mdash; AI-positive gets a bright alert and a heat map, AI-negative gets a grey indicator and no instrumentation at all.</p>
-  <p>That silence is a property of the device&rsquo;s FDA classification, not a vendor choice, and the paper has no reference standard anywhere, so the 97% figure was never checked against a false-negative cost; it also names three candidate mechanisms for the erosion and tests none. The one place anyone has measured a surfaced negative, reader sensitivity fell from 81% to 75% &mdash; making the silent side louder isn&rsquo;t the obvious fix it looks like.</p>
-  <p class="dossier-path">dossiers/2026-12-03-the-97-percent-direction-has-no-surface-no-instrumentation-and-no-reference-standard-the-silent-negative-is-the-device-class-and-the-triage-function-never-operated.md</p>
+  <p>Yesterday&rsquo;s dossier corrects the digest&rsquo;s own lead item: the 92/96/15% figures are the paper&rsquo;s &ldquo;Undone&rdquo; column, not the silent-undo rate (63/69/9%). There are no human participants anywhere in the study &mdash; it&rsquo;s 3,288 scripted agent runs, not field-measured.</p>
+  <p>The finding that survives: a prompted policy rule alone cuts the undo rate from 96% to 27%, with no persistence needed &mdash; and that persistence layer ships off by default anyway. The sharper, uncited prior art sits in the Japanese HCI record, which already named this exact design tension in 1996.</p>
+  <p class="dossier-path">dossiers/2026-12-04-the-92-percent-was-the-undone-column-a-prompted-rule-does-most-of-the-work-and-the-record-it-rests-on-is-off-by-default.md</p>
 </div>
 
 <h2>Needs your answer</h2>
 
 <div class="item">
-  <p class="question">Should staged demonstrations of embodied AI &mdash; demo videos, launch livestreams, keynote stagings &mdash; count as an interaction surface the ambient lane sweeps for, or stay incidental? Today&rsquo;s dossier found their disclosure design specified on one IEEE RAS page and tested once.</p>
-  <p class="question">Should the reviewer&rsquo;s verdict vocabulary &mdash; whether a human checker can say &ldquo;unsure&rdquo;, defer or request a second read, not just accept or reject &mdash; become a standing emphasis for the practice and interaction lanes? Today&rsquo;s dossier found it absent from every review platform read and required by one 1990s regulation.</p>
-  <p class="question">Should the warning-design and risk-communication tradition &mdash; Wogalter, Laughery, Witte &mdash; become a named source the lanes mine alongside the automation literature? Today&rsquo;s dossier found it owns the severity instrument AI-warning studies lack.</p>
+  <p class="question">Should staged demonstrations of embodied AI &mdash; demo videos, launch livestreams, keynote stagings &mdash; count as an interaction surface the ambient lane sweeps for, or stay incidental? One dossier found their disclosure design specified on one IEEE RAS page and tested once.</p>
+  <p class="question">Should the reviewer&rsquo;s verdict vocabulary &mdash; whether a human checker can say &ldquo;unsure&rdquo;, defer or request a second read, not just accept or reject &mdash; become a standing emphasis for the practice and interaction lanes? One dossier found it absent from every review platform read and required by one 1990s regulation.</p>
+  <p class="question">Should the warning-design and risk-communication tradition &mdash; Wogalter, Laughery, Witte &mdash; become a named source the lanes mine alongside the automation literature? One dossier found it owns the severity instrument AI-warning studies lack.</p>
   <a class="btn" href="https://github.com/sideri-dev/limen-research/edit/main/QUESTIONS.md">Answer on GitHub &rarr;</a>
 </div>
 
-<h2>This week</h2>
+<h2>The gate</h2>
 
 <div class="item">
-  <p><strong>Pattern 1 &mdash; The quiet state has no surface, and silence reads as the negative.</strong> Four lanes hit one mechanism this week &mdash; a model&rsquo;s narration going silent by default, a clinical AI&rsquo;s negative flag, a smartwatch&rsquo;s undetected stress episode, an unopened inbox &mdash; each read as proof nothing needed attention when the silence was a property of the instrument. Not a louder negative (sensitivity fell 81%&rarr;75% the one time that was tried) &mdash; instrument the quiet branch and probe it actively.</p>
-  <p><strong>Pattern 2 &mdash; Approval surfaces are getting a vocabulary from outside HCI research.</strong> A Singapore advisory, a Thai regulator, a Japanese digital-agency standard, and two vendors (Vercel, Linear) converged on three properties any approval grant needs: reach, named authority, and whether the reviewer can change the outcome &mdash; a study of coding-agent incidents found 17 of 20 control breakdowns happened because that scope was invisible to the person relying on it. Put scope and enforcement on a persistent surface outside the chat, not more hard stops.</p>
+  <p>15 open drafts await a decision, none yet decided.</p>
+  <ul class="note" style="list-style: disc; padding-left: 1.2rem;">
+    <li><strong>DRAFT-KB-16</strong> &mdash; the watched party is not a principal in any shipped role table, safety eval or indicator duty &mdash; 4 blocks, 1 objection.</li>
+    <li><strong>DRAFT-KB-17</strong> &mdash; the second encoding, not the effort, moves the human&rsquo;s catch of a bad AI action &mdash; 4 blocks, 5 objections.</li>
+    <li><strong>DRAFT-KB-18</strong> &mdash; the statement loses to the already-logged record in all three seats &mdash; 4 blocks, 2 objections.</li>
+    <li><strong>DRAFT-KB-19</strong> &mdash; the trouble-point turn is one short re-prompt against doctrine prescribing elaboration &mdash; 3 blocks, 2 objections.</li>
+    <li><strong>DRAFT-KB-20</strong> &mdash; the agent never holds the asset: credentials and verdicts travel channels it cannot rewrite &mdash; 3 blocks, 5 objections.</li>
+    <li><strong>DRAFT-KB-21</strong> &mdash; oversight budget is spent at configuration time, not per-step &mdash; 3 blocks, 4 objections.</li>
+    <li><strong>DRAFT-KB-22</strong> &mdash; context-retention policy is interface behavior; a remembered preference is an untold grant &mdash; 2 blocks, 1 objection.</li>
+    <li><strong>DRAFT-KB-23</strong> &mdash; the paired-instrument dissociation on ambient/agentic surfaces, sign inverted &mdash; 2 blocks, 3 objections.</li>
+    <li><strong>DRAFT-KB-24</strong> &mdash; the actionable signal lives in the return shape the actor reads &mdash; 2 blocks, 5 objections.</li>
+    <li><strong>DRAFT-KB-25</strong> &mdash; requested-versus-realised adherence is uninstrumented; the knob buys confidence &mdash; 2 blocks, 7 objections.</li>
+    <li><strong>DRAFT-KB-26</strong> &mdash; the pass-signal is built so it cannot register the failure it gates &mdash; 1 block, 4 objections.</li>
+    <li><strong>DRAFT-KB-27</strong> &mdash; an approval is a point-in-time judgment needing an expiry and object-binding &mdash; 1 block, 4 objections.</li>
+    <li><strong>DRAFT-KB-28</strong> &mdash; the quiet branch is an assertion: specify what &ldquo;nothing&rdquo; means and instrument it &mdash; 1 block, 10 objections.</li>
+    <li><strong>DRAFT-KB-29</strong> &mdash; the reviewer&rsquo;s verdict is a vocabulary: named authority, an &ldquo;unsure&rdquo; state &mdash; 1 block, 6 objections.</li>
+    <li><strong>DRAFT-KB-30</strong> &mdash; &ldquo;how many alternatives&rdquo; has no evidenced number &mdash; 1 block, 3 objections.</li>
+  </ul>
+  <p class="note">BACKLOG for the gate: 5 items queued (#92&ndash;#96), at the ceiling, unchanged since last Saturday. Three new kb-drafts (KB-28 through -30) joined, taking the open gate from 12 rows to 15.</p>
+  <a class="btn" href="https://github.com/sideri-dev/limen-research/edit/main/GATE.md">Edit GATE.md &rarr;</a>
 </div>
 
 <h2>Run notes</h2>
 
 <div class="item note">
-  <p><strong>Lane outcomes:</strong> interaction placed 3 of today&rsquo;s 5 slots, ambient placed 2 &mdash; both of ambient&rsquo;s submissions this cycle made the cap, two real items being a good day for that lane, not padding. Practice and capability each submitted verified items that ranked below the cap; neither was killed on the merits. No lane returned empty this run.</p>
-  <p>Verified but below today&rsquo;s five-item cap (not to be resubmitted unchanged):</p>
+  <p><strong>Lane outcomes:</strong> interaction placed 2 of today&rsquo;s 5 slots, capability placed 2, practice placed 1. Ambient&rsquo;s one survivor (an unevaluated demo) did not clear the cap &mdash; consistent with this lane staying thin by design, not a defect.</p>
+  <p><strong>Two editorial judgment calls on items the verifier flagged:</strong> the Gemini Argon/Carbon item ran on the strength of its new December 15 retirement fact, not the older price-doubling fact already published last month. A Korean Cartoonists Association item citing UNESCO testimony was left out of today&rsquo;s five despite a verifier-judged new detail (a three-way, separately-grantable consent framing) &mdash; the underlying survey has been resubmitted and killed roughly six or seven times already across this corpus, and it ranked last of eleven verified items today on its own merits.</p>
+  <p>Verified but below today&rsquo;s five-item cap:</p>
   <ul>
-    <li>WorkOS interview: at Resolve AI, agents triage pages first and engineers no longer go on call &mdash; audit is named unsolved, not shipped &mdash; practice</li>
-    <li>WorkOS interview: Qodo&rsquo;s Itamar Friedman argues the pull request is the wrong review unit once agents write most of the code &mdash; practice</li>
-    <li>WorkOS interview: Miggo&rsquo;s Daniel Schechter says agent authorization has to answer &ldquo;why,&rdquo; making it an observability problem, not a policy-engine one &mdash; practice</li>
-    <li>WorkOS interview: Sentry dropped its CMS entirely and gave marketing a coding agent instead &mdash; practice</li>
-    <li>Amazon Ergo: a 1.1-trillion-parameter open-weight model, 55 billion active per token, priced at $1/$3 per million tokens on Bedrock &mdash; capability, vendor-primary</li>
-    <li>Google doubles Gemini 3.6/3.8 Flash API pricing effective January 1, 2027 &mdash; capability, vendor-primary</li>
-    <li>DStreamer: Apple&rsquo;s diffusion-based speculative decoding, 3.8x serving throughput at matched latency &mdash; capability</li>
-    <li>Paxa PoopeyASR: a 50.5-million-parameter Thai-English speech recognizer, CPU real-time factor up to 394x &mdash; capability</li>
-    <li>LongMemOS: zero-LLM memory writes claiming 40-167ms cold start &mdash; weakest survivor this cycle, a single company&rsquo;s self-benchmark of a closed engine with zero independent replication &mdash; capability</li>
+    <li>Scientists want narrow, checkable safeguards for AI agents, not general trust assurances</li>
+    <li>A spoken model &ldquo;hears&rdquo; tone but doesn&rsquo;t act on it &mdash; preference-tuning on its own warnings halves the gap</li>
+    <li>Perdura: moving task-state tracking from the model into the runtime cuts a strong model&rsquo;s token cost 11&ndash;38% at equal score</li>
+    <li>Live-lecture repair leaves little trace an AI could learn from &mdash; three places to intervene without replacing the lecturer</li>
+    <li>TangiMap re-maps generic physical controls to whatever app is in front of you &mdash; unevaluated demo</li>
   </ul>
-  <p><strong>Source concentration, flagged for the monthly audit:</strong> five WorkOS-blog items (four above, plus one that ran below-cap yesterday) have now run across two consecutive digests, all published the same day (Dec 3). None was killed on the merits &mdash; each stands on its own fetched, quoted content &mdash; but the concentration itself is worth the auditor&rsquo;s eye.</p>
-  <p><strong>Kill-ledger misses, named defects for the monthly audit, not fixed here:</strong> &ldquo;Sidecar&rdquo; (&ldquo;Too long to watch, too short to leave,&rdquo; arXiv:2610.27170) was resubmitted for a second time despite being kill-ledger-listed twice already for duplication; the Japan Actors&rsquo; Union (日本俳優連合) three-stage AI-voice consent guideline was resubmitted as a duplicate of an item already published 2026-11-18 (its source this time does independently confirm a membership figure of roughly 2,600 members that the earlier write-up couldn&rsquo;t verify and dropped). Both compound a pattern of a lane&rsquo;s own duplicate-check failing, already on record from recent cycles.</p>
-  <p><strong>Precision note:</strong> one below-cap item&rsquo;s relevance line was corrected this run to remove an overstated citation to a standing decision that doesn&rsquo;t exist in that form &mdash; the underlying pattern is tracked only in an internal draft and an unresolved question, not a settled rule. Same drift flagged the same week in this pipeline&rsquo;s own weekly synthesis.</p>
-  <p><strong>Questions:</strong> three shown above remain open; two more are open in the full version. No new question added this run &mdash; the channel was already at its five-open cap, and nothing in today&rsquo;s material would otherwise have cleared the bar for one.</p>
+  <p><strong>A dedupe gap flagged for the monthly audit:</strong> the index this pipeline checks against doesn&rsquo;t track individual items precisely enough, so a lane relying on it plus a two-week lookback can miss something published, and already killed once as a duplicate, further back than that. It hit the ambient lane hard today &mdash; two of its three submissions were duplicates of items already run in mid-November, one of them a second miss on an item already caught once before.</p>
   <p>Kill ledger:</p>
   <ul>
-    <li>KILLED 2026-12-04 &mdash; Sidecar: &ldquo;Too long to watch, too short to leave&rdquo; &mdash; <a href="https://arxiv.org/abs/2610.27170">arxiv.org/abs/2610.27170</a> &mdash; duplicate-of-digest (second resubmission of a ledger-listed defect)</li>
-    <li>KILLED 2026-12-04 &mdash; Japan Actors&rsquo; Union (日本俳優連合) three-stage AI-voice consent guideline &mdash; duplicate-of-digest</li>
+    <li>KILLED 2026-12-05 &mdash; Vercel, &ldquo;AGENTS.md outperforms Skills in our agent evals&rdquo; &mdash; stale, ten months outside the recency window, undercut by its own text</li>
+    <li>KILLED 2026-12-05 &mdash; Descript, &ldquo;Designing for AI&rdquo; &mdash; duplicate of an item already published nine days earlier</li>
+    <li>KILLED 2026-12-05 &mdash; a ヒューマンインタフェース学会 paper on an adaptive-embodiment retail agent &mdash; <a href="https://doi.org/10.11184/his.28.3_339">doi.org/10.11184/his.28.3_339</a> &mdash; duplicate, third occurrence of the same paper</li>
+    <li>KILLED 2026-12-05 &mdash; a ヒューマンインタフェース学会 paper on a semi-autonomous home-learning robot &mdash; <a href="https://doi.org/10.11184/his.28.3_353">doi.org/10.11184/his.28.3_353</a> &mdash; duplicate of an item already published</li>
   </ul>
 </div>
 
