@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Limen — 2026-12-05</title>
+<title>Limen — 2026-12-06</title>
 <style>
   :root {
     --bg: #faf9f7;
@@ -91,66 +91,66 @@
 <body>
 
 <header>
-  <p class="date">Limen — 2026-12-05</p>
-  <p class="read-time">~6 min read</p>
+  <p class="date">Limen — 2026-12-06</p>
+  <p class="read-time">~5 min read</p>
 </header>
 
 <h2>Today</h2>
 
 <div class="item">
-  <h3>1. Routing human review by an AI annotator&rsquo;s own confidence reaches human accuracy at 30% less human time.</h3>
+  <h3>1. A deliberate robot malfunction erodes only competence-trust &mdash; not whether people see it as an agent at all.</h3>
+  <span class="tag">(single-source &mdash; peer-reviewed full paper, abstract-level)</span>
+  <p>Five weekly sessions with a TurtleBot2, ending in a staged breakdown. Across the five weeks, people&rsquo;s sense of what kind of thing the robot <em>is</em> kept shifting fluidly rather than locking into a category &mdash; but the malfunction only hit one thing: trust in its competence. The broader sense of its agency held steady.</p>
+  <p>Design implication: a failure-recovery flow should target the competence-trust channel specifically, not assume one bad moment degrades everything a user believes about the system.</p>
+  <a class="btn" href="https://doi.org/10.1145/3841580.3841616">Read the source &rarr;</a>
+</div>
+
+<hr>
+
+<div class="item">
+  <h3>2. Microsoft&rsquo;s own interaction rules for 365 Copilot&rsquo;s embedded app widgets cap inline actions at two and ban them from ever looking like a full app.</h3>
+  <span class="tag">(single-source &mdash; vendor-primary)</span>
+  <p>Published UI guidance for MCP-app widgets inside Copilot: at most two actions per card, placed at the bottom, no side-by-side layout, and an explicit warning against porting a full application experience into the chat surface. The stated discipline: &ldquo;extract capabilities, don&rsquo;t replicate interfaces.&rdquo;</p>
+  <p>A usable constraint for anyone building a chat-embedded plugin: resist the urge to recreate your product&rsquo;s own UI inside someone else&rsquo;s chrome.</p>
+  <a class="btn" href="https://learn.microsoft.com/en-us/plugins/plugin-mcp-apps-ui-guidelines">Read the source &rarr;</a>
+</div>
+
+<hr>
+
+<div class="item">
+  <h3>3. Matching a synthetic voice&rsquo;s accent to an avatar&rsquo;s apparent ethnicity doesn&rsquo;t read as &ldquo;fit&rdquo; &mdash; and a 50/50 blended face gets penalized even with its own matching voice.</h3>
+  <span class="tag">(single-source &mdash; peer-reviewed poster, abstract-level)</span>
+  <p>Twenty Japanese speakers rated fifteen talking-head agents across matched and mismatched voice/face pairings. A large effect ran through the data, but the blended face lost even when paired with its nominally congruent voice &mdash; the authors&rsquo; own read is that the manipulation confounds accent with perceived prestige and synthesis quality, not pure ethnic matching.</p>
+  <p>Treat voice/face pairing as its own design decision to test, not a congruence heuristic borrowed from elsewhere.</p>
+  <a class="btn" href="https://doi.org/10.1145/3841580.3845754">Read the source &rarr;</a>
+</div>
+
+<hr>
+
+<div class="item">
+  <h3>4. Flagging uncertain content with evaluative context beats flagging it with a confidence score alone.</h3>
   <span class="tag">(single-source &mdash; arXiv preprint)</span>
-  <p>8 AI agents against 4 expert annotators on 947 medical-image segmentation targets: the best agent falls short (0.669 vs. 0.716 Dice), but its confidence predicts its errors well enough that redoing only the low-confidence masks reaches full human accuracy at 30% less time.</p>
-  <p>Route review effort by the model&rsquo;s own confidence, not uniform re-checking.</p>
-  <a class="btn" href="https://arxiv.org/abs/2612.04626">Read the source &rarr;</a>
+  <p>An 18-person study pit U-Lens &mdash; which surfaces uncertain content alongside an explanation of why it&rsquo;s uncertain &mdash; against a bare confidence-cue baseline. U-Lens won on verification efficiency, effort allocation and perceived workload across every stage tested. The authors&rsquo; own framing: &ldquo;seeing uncertainty is not the same as managing it.&rdquo;</p>
+  <p>The design decision this names directly: an uncertainty treatment needs context attached to the flag, not just a number.</p>
+  <a class="btn" href="https://arxiv.org/abs/2607.10604">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>2. Gemini 4 Argon retires into Carbon on December 15 &mdash; the pinned ID that looked cheaper last month won&rsquo;t exist by then.</h3>
-  <span class="tag">(update &mdash; vendor-primary)</span>
-  <p>The Carbon/Argon price doubling already ran here (Dec 1, $4/$20 up from intro pricing). New: Google&rsquo;s own changelog confirms Argon stops being selectable from December 15 and reroutes to Carbon at Carbon&rsquo;s price.</p>
-  <p>A pinned model string is provisional against the vendor&rsquo;s own deprecation calendar, not a stable contract.</p>
-  <a class="btn" href="https://aistudio.google.com/docs/pricing">Read the source &rarr;</a>
-</div>
-
-<hr>
-
-<div class="item">
-  <h3>3. A reconstructed goal-tree beats the raw action log for showing what an agent did, and the gap grows where it matters most.</h3>
+  <h3>5. Certifying a repair before replaying a failed agent action &mdash; instead of just retrying &mdash; kills duplicate-charge-type harms outright.</h3>
   <span class="tag">(single-source &mdash; arXiv preprint)</span>
-  <p>14 regular agent users blind-judged trees built by six LLMs against 142 of their own sessions: 78.7% found the tree helpful, rising to 86.8% past 450 actions.</p>
-  <p>Build an agent-progress surface as a goal hierarchy, not a chronological log.</p>
-  <a class="btn" href="https://arxiv.org/abs/2612.05953">Read the source &rarr;</a>
-</div>
-
-<hr>
-
-<div class="item">
-  <h3>4. Meta&rsquo;s own account of pulling Muse Image names the gap a consent control has to close: building a control and having it be legible to the people it governs are different problems.</h3>
-  <span class="tag">(practice &mdash; shipped and withdrawn)</span>
-  <p>Muse Image let anyone @-mention a public Instagram account to generate images referencing them, with no notification sent. After CAA and other talent agencies objected, Meta killed it, writing the feature &ldquo;missed the mark.&rdquo;</p>
-  <p>A consent mechanism referencing someone&rsquo;s identity needs validation from the third party it protects, not just the user.</p>
-  <a class="btn" href="https://www.engadget.com/2212843/meta-deactivates-muse-image-public-instagram-post-ai-images">Read the source &rarr;</a>
-</div>
-
-<hr>
-
-<div class="item">
-  <h3>5. A 2.5B-active, half-million-token-context model built explicitly for phones just shipped, resetting what &ldquo;on-device agent context&rdquo; means.</h3>
-  <span class="tag">(vendor-primary &mdash; OpenBMB MiniCPM5-15B-A2.5B)</span>
-  <p>MiniCPM5-15B-A2.5B activates 2.5 of its 15 billion parameters per token (vendor&rsquo;s own card, correcting a secondary source&rsquo;s 2.8B), runs a 524,288-token default window, Apache-2.0, built for native on-device agents.</p>
-  <p>Substantially more persistent working context, no network round-trip or per-token cost, than anything in this class before.</p>
-  <a class="btn" href="https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B">Read the source &rarr;</a>
+  <p>On 600 paired telecom episodes, a certificate-based repair guardrail hit a 0% false-certification rate and eliminated all 56 duplicate-write harms the next-best compliant repair still produced, lifting safe task completion from 72.8% to 80.7%.</p>
+  <p>A concrete pattern for agentic interfaces handling partial failure: certify the repair, don&rsquo;t just resend the request.</p>
+  <a class="btn" href="https://arxiv.org/abs/2612.00565">Read the source &rarr;</a>
 </div>
 
 <h2>Yesterday&rsquo;s dossier</h2>
 
 <div class="item">
-  <p>Yesterday&rsquo;s dossier corrects the digest&rsquo;s own lead item: the 92/96/15% figures are the paper&rsquo;s &ldquo;Undone&rdquo; column, not the silent-undo rate (63/69/9%). There are no human participants anywhere in the study &mdash; it&rsquo;s 3,288 scripted agent runs, not field-measured.</p>
-  <p>The finding that survives: a prompted policy rule alone cuts the undo rate from 96% to 27%, with no persistence needed &mdash; and that persistence layer ships off by default anyway. The sharper, uncited prior art sits in the Japanese HCI record, which already named this exact design tension in 1996.</p>
-  <p class="dossier-path">dossiers/2026-12-04-the-92-percent-was-the-undone-column-a-prompted-rule-does-most-of-the-work-and-the-record-it-rests-on-is-off-by-default.md</p>
+  <p>Yesterday&rsquo;s dossier takes apart the headline figure behind Saturday&rsquo;s top item (the medical-image triage study): the &ldquo;confidence&rdquo; driving its routing policy is the AI&rsquo;s own uncorroborated self-rating, and the touted 30% time saving assumes zero review time for retained masks while quietly starting 41 of 82 scans pre-assisted &mdash; the clean scratch-only number is 25%, and the paper&rsquo;s own worst case is 3%.</p>
+  <p>Its correlation figure (&rho; = 0.72) is weaker than purpose-built segmentation-QC estimators that have hit 0.95+ since 2017, and screening radiology ran this exact tradeoff seven years earlier with both axes published, which this paper never engages. No shipped review-gate product currently offers an equivalent, instrumented threshold control.</p>
+  <p class="dossier-path">dossiers/2026-12-05-the-gate-is-the-agents-own-five-point-self-report-the-30-percent-is-an-all-scan-simulation-that-charges-zero-for-everything-it-keeps-and-the-reference-free-estimators-reached-0-95-in-2017.md</p>
 </div>
 
 <h2>Needs your answer</h2>
@@ -162,51 +162,28 @@
   <a class="btn" href="https://github.com/sideri-dev/limen-research/edit/main/QUESTIONS.md">Answer on GitHub &rarr;</a>
 </div>
 
-<h2>The gate</h2>
-
-<div class="item">
-  <p>15 open drafts await a decision, none yet decided.</p>
-  <ul class="note" style="list-style: disc; padding-left: 1.2rem;">
-    <li><strong>DRAFT-KB-16</strong> &mdash; the watched party is not a principal in any shipped role table, safety eval or indicator duty &mdash; 4 blocks, 1 objection.</li>
-    <li><strong>DRAFT-KB-17</strong> &mdash; the second encoding, not the effort, moves the human&rsquo;s catch of a bad AI action &mdash; 4 blocks, 5 objections.</li>
-    <li><strong>DRAFT-KB-18</strong> &mdash; the statement loses to the already-logged record in all three seats &mdash; 4 blocks, 2 objections.</li>
-    <li><strong>DRAFT-KB-19</strong> &mdash; the trouble-point turn is one short re-prompt against doctrine prescribing elaboration &mdash; 3 blocks, 2 objections.</li>
-    <li><strong>DRAFT-KB-20</strong> &mdash; the agent never holds the asset: credentials and verdicts travel channels it cannot rewrite &mdash; 3 blocks, 5 objections.</li>
-    <li><strong>DRAFT-KB-21</strong> &mdash; oversight budget is spent at configuration time, not per-step &mdash; 3 blocks, 4 objections.</li>
-    <li><strong>DRAFT-KB-22</strong> &mdash; context-retention policy is interface behavior; a remembered preference is an untold grant &mdash; 2 blocks, 1 objection.</li>
-    <li><strong>DRAFT-KB-23</strong> &mdash; the paired-instrument dissociation on ambient/agentic surfaces, sign inverted &mdash; 2 blocks, 3 objections.</li>
-    <li><strong>DRAFT-KB-24</strong> &mdash; the actionable signal lives in the return shape the actor reads &mdash; 2 blocks, 5 objections.</li>
-    <li><strong>DRAFT-KB-25</strong> &mdash; requested-versus-realised adherence is uninstrumented; the knob buys confidence &mdash; 2 blocks, 7 objections.</li>
-    <li><strong>DRAFT-KB-26</strong> &mdash; the pass-signal is built so it cannot register the failure it gates &mdash; 1 block, 4 objections.</li>
-    <li><strong>DRAFT-KB-27</strong> &mdash; an approval is a point-in-time judgment needing an expiry and object-binding &mdash; 1 block, 4 objections.</li>
-    <li><strong>DRAFT-KB-28</strong> &mdash; the quiet branch is an assertion: specify what &ldquo;nothing&rdquo; means and instrument it &mdash; 1 block, 10 objections.</li>
-    <li><strong>DRAFT-KB-29</strong> &mdash; the reviewer&rsquo;s verdict is a vocabulary: named authority, an &ldquo;unsure&rdquo; state &mdash; 1 block, 6 objections.</li>
-    <li><strong>DRAFT-KB-30</strong> &mdash; &ldquo;how many alternatives&rdquo; has no evidenced number &mdash; 1 block, 3 objections.</li>
-  </ul>
-  <p class="note">BACKLOG for the gate: 5 items queued (#92&ndash;#96), at the ceiling, unchanged since last Saturday. Three new kb-drafts (KB-28 through -30) joined, taking the open gate from 12 rows to 15.</p>
-  <a class="btn" href="https://github.com/sideri-dev/limen-research/edit/main/GATE.md">Edit GATE.md &rarr;</a>
-</div>
-
 <h2>Run notes</h2>
 
 <div class="item note">
-  <p><strong>Lane outcomes:</strong> interaction placed 2 of today&rsquo;s 5 slots, capability placed 2, practice placed 1. Ambient&rsquo;s one survivor (an unevaluated demo) did not clear the cap &mdash; consistent with this lane staying thin by design, not a defect.</p>
-  <p><strong>Two editorial judgment calls on items the verifier flagged:</strong> the Gemini Argon/Carbon item ran on the strength of its new December 15 retirement fact, not the older price-doubling fact already published last month. A Korean Cartoonists Association item citing UNESCO testimony was left out of today&rsquo;s five despite a verifier-judged new detail (a three-way, separately-grantable consent framing) &mdash; the underlying survey has been resubmitted and killed roughly six or seven times already across this corpus, and it ranked last of eleven verified items today on its own merits.</p>
+  <p><strong>Lane outcomes:</strong> ambient placed 2 of today&rsquo;s 5 slots, practice placed 1, interaction placed 1, capability placed 1. Capability submitted 5 items, all survived verification, only 1 cleared the cap on rank. Interaction submitted 4 and practice submitted 5; each placed only 1, the rest dying to dedupe or staleness (see below).</p>
   <p>Verified but below today&rsquo;s five-item cap:</p>
   <ul>
-    <li>Scientists want narrow, checkable safeguards for AI agents, not general trust assurances</li>
-    <li>A spoken model &ldquo;hears&rdquo; tone but doesn&rsquo;t act on it &mdash; preference-tuning on its own warnings halves the gap</li>
-    <li>Perdura: moving task-state tracking from the model into the runtime cuts a strong model&rsquo;s token cost 11&ndash;38% at equal score</li>
-    <li>Live-lecture repair leaves little trace an AI could learn from &mdash; three places to intervene without replacing the lecturer</li>
-    <li>TangiMap re-maps generic physical controls to whatever app is in front of you &mdash; unevaluated demo</li>
+    <li>A model that reads its own hidden state to withhold inappropriate tool calls before they run &mdash; 52% caught at a 5% false-positive rate, vs. at most 37% for label-free baselines</li>
+    <li>A server-side page cache for repeated search-result lookups cuts time-to-first-token from 2.0s to 0.23s</li>
+    <li>Backchannel timing predicted by a voice-activity model beats random timing for perceived listening quality on a robot head (N=12, the thinnest study of the three HAI items this run)</li>
+    <li>A 2.5B on-device model trained on 1.2T tokens beats every evaluated model up to 7.3B parameters &mdash; no company affiliation is stated on the source itself</li>
+    <li>A sparse-attention indexer sized per layer instead of fixed cuts time-to-first-token up to 1.76x at 1M-token context</li>
   </ul>
-  <p><strong>A dedupe gap flagged for the monthly audit:</strong> the index this pipeline checks against doesn&rsquo;t track individual items precisely enough, so a lane relying on it plus a two-week lookback can miss something published, and already killed once as a duplicate, further back than that. It hit the ambient lane hard today &mdash; two of its three submissions were duplicates of items already run in mid-November, one of them a second miss on an item already caught once before.</p>
+  <p><strong>Two dedupe gaps flagged for the monthly audit, one of them escalating:</strong> one lane&rsquo;s own duplicate-check only looked back a few days this run and missed several resubmissions from as far back as September; a second lane ran three dead-on-dedupe submissions in one pass, including a case of silently reusing a source already marked &ldquo;do not resubmit unchanged&rdquo; &mdash; a pattern now, not a one-off.</p>
   <p>Kill ledger:</p>
   <ul>
-    <li>KILLED 2026-12-05 &mdash; Vercel, &ldquo;AGENTS.md outperforms Skills in our agent evals&rdquo; &mdash; stale, ten months outside the recency window, undercut by its own text</li>
-    <li>KILLED 2026-12-05 &mdash; Descript, &ldquo;Designing for AI&rdquo; &mdash; duplicate of an item already published nine days earlier</li>
-    <li>KILLED 2026-12-05 &mdash; a ヒューマンインタフェース学会 paper on an adaptive-embodiment retail agent &mdash; <a href="https://doi.org/10.11184/his.28.3_339">doi.org/10.11184/his.28.3_339</a> &mdash; duplicate, third occurrence of the same paper</li>
-    <li>KILLED 2026-12-05 &mdash; a ヒューマンインタフェース学会 paper on a semi-autonomous home-learning robot &mdash; <a href="https://doi.org/10.11184/his.28.3_353">doi.org/10.11184/his.28.3_353</a> &mdash; duplicate of an item already published</li>
+    <li>KILLED 2026-12-06 &mdash; a repeat resubmission of an already-killed four-step monitoring-cycle study &mdash; <a href="https://arxiv.org/abs/2510.05307">arxiv.org/abs/2510.05307</a> &mdash; duplicate, named defect (4th+ resubmission)</li>
+    <li>KILLED 2026-12-06 &mdash; a study on missed silent agent defects &mdash; <a href="https://arxiv.org/abs/2610.27801">arxiv.org/abs/2610.27801</a> &mdash; duplicate, resubmission</li>
+    <li>KILLED 2026-12-06 &mdash; a large oversight-timing study already the subject of an existing dossier &mdash; <a href="https://arxiv.org/abs/2604.04918">arxiv.org/abs/2604.04918</a> &mdash; duplicate, over-mined source</li>
+    <li>KILLED 2026-12-06 &mdash; Linear&rsquo;s rejection of modeling agent work as sub-issues &mdash; duplicate of an item already published</li>
+    <li>KILLED 2026-12-06 &mdash; Cursor&rsquo;s rejection of spec-driven development&rsquo;s frozen spec &mdash; duplicate, named defect, resubmission</li>
+    <li>KILLED 2026-12-06 &mdash; Replit&rsquo;s own account of rejecting its &ldquo;sidekick&rdquo; architecture &mdash; duplicate, undisclosed resubmission, stale</li>
+    <li>KILLED 2026-12-06 &mdash; a 1Password post on verification over a single console &mdash; generic relevance, unsupported vendor claims, stale</li>
   </ul>
 </div>
 
