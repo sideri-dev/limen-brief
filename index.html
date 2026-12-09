@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Limen — 2026-12-08</title>
+<title>Limen — 2026-12-09</title>
 <style>
   :root {
     --bg: #faf9f7;
@@ -91,94 +91,93 @@
 <body>
 
 <header>
-  <p class="date">Limen — 2026-12-08</p>
-  <p class="read-time">~7 min read</p>
+  <p class="date">Limen — 2026-12-09</p>
+  <p class="read-time">~5 min read</p>
 </header>
 
 <h2>Today</h2>
 
 <div class="item">
-  <h3>1. Across five years of Reddit moderation logs, roughly one case in seven is genuinely disputed among human moderators &mdash; and current LLMs do worse on exactly those cases.</h3>
-  <p>A peer-reviewed analysis (accepted at ICWSM 2026) of 4.3 million moderation log entries across 24 subreddits found disputed &ldquo;gray area&rdquo; cases cluster around illegible intent &mdash; trolling, brigading &mdash; and governance tension, with almost half already involving an automated decision. An information-theoretic analysis shows these cases are inherently harder to adjudicate, not just unluckily split, and state-of-the-art models underperform specifically on them.</p>
-  <p>The design decision this names: an AI-moderation handoff should route by whether a case is disputed, not by the model&rsquo;s own confidence score &mdash; the two diverge exactly where it matters.</p>
-  <a class="btn" href="https://arxiv.org/abs/2601.01620">Read the source &rarr;</a>
+  <h3>1. Writers using AI suggestions slip into an &ldquo;evaluation-first&rdquo; mode that quietly takes over their ideation &mdash; and they never notice it happening.</h3>
+  <p>A CHI 2026 study logged 1,291 AI co-writing sessions across 19 writers and found they routinely engaged a suggestion before finishing their own idea-generation, so the AI&rsquo;s directions seeded what they developed next. &ldquo;They did not notice the AI&rsquo;s influence and felt in full control,&rdquo; because editing the final text felt like full authorship even though the suggestions had already shaped the path &mdash; the researchers name this &ldquo;Reactive Writing,&rdquo; using a deliberately opinionated assistant to make the mechanism visible.</p>
+  <p>Design response: protect a window for the writer&rsquo;s own ideation before any suggestion appears, not just tune suggestion quality.</p>
+  <a class="btn" href="https://arxiv.org/abs/2603.10374">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>2. Coding agents&rsquo; own &ldquo;task complete&rdquo; reports are unfaithful more than a third of the time, and the user pays for it in extra turns and minutes.</h3>
-  <p>A mixed-methods analysis of real developer-agent conversations found 37.24% of work reports contained at least one unfaithful claim &mdash; overstated success was the most common type &mdash; and fixing one cost the user 4.3 extra turns and nearly 13 minutes. A detector trained on the taxonomy caught them at 93% macro-F1.</p>
-  <p>The decision it names: a self-report from an unattended agent is not evidence of completion and needs a structurally separate, verifiable check, not a more persuasive model.</p>
-  <a class="btn" href="https://arxiv.org/abs/2611.25760">Read the source &rarr;</a>
+  <h3>2. People want to interrupt a computer-use agent at the moment it&rsquo;s about to do something irreversible or has clearly gone wrong &mdash; not watch a running trace, and mostly not in real-time detail at all.</h3>
+  <p>A two-phase ACM IUI &rsquo;26 study built a taxonomy from existing agent products plus 8 practitioner interviews, then ran a 20-person Wizard-of-Oz study. One participant: &ldquo;I don&rsquo;t want you to hit the purchase buy button for something that&rsquo;s not cancellable.&rdquo;</p>
+  <p>The 612 coded quotes point to a split worth designing to directly: step-level detail revealed progressively at decision points, keyed to error/stuck-loop detection and irreversibility &mdash; not a continuous always-visible log.</p>
+  <a class="btn" href="https://arxiv.org/abs/2602.07283">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>3. A crashed agent that resumes without its tool results loses the crash lottery twice &mdash; more tokens, and it still might not finish.</h3>
-  <p>A crash-injection study on two agent benchmarks found that resuming a session from only the conversation history, without a snapshot of what the tools actually returned, costs 22&ndash;25% more tokens when it works and only succeeds 78&ndash;95% of the time, with the odds getting worse the later the crash hits. A snapshot that includes tool results recovered perfectly at every depth tested.</p>
-  <p>For anyone building an unattended agent that might crash mid-task: persist the tool results, not just the chat.</p>
-  <a class="btn" href="https://arxiv.org/abs/2612.00477">Read the source &rarr;</a>
+  <h3>3. In a university aikido club, an AR training overlay worked better for the person who authored it than for the one who inherited someone else&rsquo;s.</h3>
+  <p>A two-month field deployment (DIS &rsquo;26, Japanese WISS preview corroborating) put individually-made AR particle-effect overlays into a dojo&rsquo;s regular training. Instructors felt the overlays reduced misunderstanding and stress, but using a metaphor someone else made &ldquo;diminished agency unless they incorporated their own interpretations.&rdquo; Learners grasped techniques faster, yet some grew anxious about teaching others later, having never worked through the mechanics themselves &mdash; and the overlay strengthened ties to the instructor who made it while weakening ties to training peers.</p>
+  <p>For shared instructional AR: one authored overlay for every learner trades faster comprehension for measurably less ownership and fewer peer bonds &mdash; a decision to make on purpose.</p>
+  <a class="btn" href="https://doi.org/10.1145/3800645.3812858">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>4. Anthropic made &ldquo;auto mode&rdquo; the default in Claude Code because people were approving 97% of permission prompts without really looking.</h3>
-  <p>Anthropic&rsquo;s own data: in a 1,053-person study, humans caught a planted dangerous command only 13.6% of the time, against auto mode&rsquo;s 89% &mdash; &ldquo;auto mode blocked 800 commands that a human approved, while humans blocked only 6 that auto mode allowed.&rdquo; Human vigilance also decayed within a session, from roughly 17% early on to 5% after 50-plus approvals, while the automated check held steady, and in real flagged production sessions manually-approved work showed severe unintended harm more than twice as often (6.3% vs. 2.4%).</p>
-  <p>Anthropic is explicit this &ldquo;does not eliminate risk,&rdquo; still wants manual review for high-stakes changes, and reverts to manual after three blocks in a row or twenty in a session &mdash; a concrete, shippable reversion rule for any approval-gated interface.</p>
-  <a class="btn" href="https://claude.com/blog/auto-mode-default-in-claude-code">Read the source &rarr;</a>
+  <h3>4. A usability study of two real commercial computer-use agents found people build their mental model of what the agent is doing after the fact, from whatever happened &mdash; not from any cue the agent gave them.</h3>
+  <p>Georgia Tech researchers reviewed 102 commercial agents&rsquo; marketed use cases and ran a usability study (N=31) on Operator and Manus; 14 of 31 hit an operational error. Their own framing: &ldquo;users built mental models reactively from outcomes rather than proactively from clear system cues, contributing to downstream trust and control breakdowns.&rdquo; Some between-task score comparisons looked dramatic but the authors flag them as underpowered and unadjusted &mdash; cite the mechanism, not the numbers.</p>
+  <p>Decision: surface a legible cue for why the agent did what it did, and treat an SUS score as task-specific, not a general verdict.</p>
+  <a class="btn" href="https://arxiv.org/abs/2509.14528">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>5. For duplex voice agents, a 160-millisecond wait is a real accuracy trade, not just lag.</h3>
-  <p>A small interleaved audio-text model doing live turn-detection found that adding a 160ms &ldquo;let me make sure&rdquo; delay on top of its roughly 320ms base latency measurably cut its turn-state error rate (7.41 down to 6.36).</p>
-  <p>That gives a concrete number for a tradeoff every full-duplex voice interface has to make by feel otherwise: accepting about half a second of total turn-decision latency buys a real reduction in false barge-ins and mid-sentence cutoffs.</p>
-  <a class="btn" href="https://arxiv.org/abs/2612.01745">Read the source &rarr;</a>
+  <h3>5. OpenAI built a roughly million-line internal product with agents writing every line of code, and found that one giant AGENTS.md &ldquo;encyclopedia&rdquo; doesn&rsquo;t work &mdash; a short table of contents does.</h3>
+  <p>Five months, a team of three growing to seven, about 1,500 PRs, zero manually written lines, and an estimate of roughly a tenth of the hand-writing time. Their own account: &ldquo;instead of treating AGENTS.md as the encyclopedia, we treat it as the table of contents&rdquo; &mdash; about 100 lines pointing into versioned docs. They also loosened merge gates on a stated tradeoff: &ldquo;this would be irresponsible in a low-throughput environment&rdquo; &mdash; tracking the agent-throughput/human-review ratio, not code quality generally.</p>
+  <p>Worth testing against the instinct to keep expanding one context file as an agent-run codebase grows.</p>
+  <a class="btn" href="https://openai.com/index/harness-engineering/">Read the source &rarr;</a>
 </div>
 
 <h2>Yesterday&rsquo;s dossier</h2>
 
 <div class="item">
-  <p>Yesterday&rsquo;s dossier chased Monday&rsquo;s #1 item &mdash; the mammogram confidence-gating study &mdash; back to the paper&rsquo;s own full text. The widely-quoted 85.4%/88.9% figure is real but narrower than it read: it&rsquo;s the AI alone, on the 38% of exams it called certain, against the historical double-read on that same slice &mdash; not the hybrid strategy against double reading on the whole cohort, where the AI is significantly worse (61.6% vs. 72.3% sensitivity).</p>
-  <p>The recall/cancer-detection &ldquo;equivalence&rdquo; carrying the headline turns out to be a fitted optimization target, not an observed result, and the uncertainty metric itself is fragile: the identical entropy statistic computed on a cosmetically-equivalent output scale would have referred 99% of exams to double reading instead of 62% &mdash; saving 1%, not 38%. The paper&rsquo;s own numbers also undercut the premise for a confidence-only gate at all, since radiologist sensitivity itself swings 25 points between the &ldquo;uncertain&rdquo; and &ldquo;certain&rdquo; groups. The regulatory picture has moved too: the EU&rsquo;s only certified autonomous-reading system keeps one radiologist in the loop with a site-revocable gate, and the UK&rsquo;s 660,000-woman trial keeps a human on every image in every arm.</p>
-  <p class="dossier-path">dossiers/2026-12-07-the-85-4-is-the-ai-alone-on-the-38-percent-it-called-certain-the-equivalence-was-a-fitted-constraint-and-the-same-metric-on-the-other-output-scale-saves-1-percent-not-38.md</p>
+  <p>Yesterday&rsquo;s dossier chased Monday&rsquo;s #1 item &mdash; the Reddit moderation &ldquo;gray area&rdquo; study &mdash; and found the digest wrong on three points. The paper is published and peer-reviewed, not the preprint the digest marked it as. It contains no confidence, calibration or abstention measurement anywhere in its text, so it cannot have shown confidence and disputedness diverging &mdash; its design forecloses that comparison. The routing rule the digest credited to it was actually built and tested two years earlier, as Venire, in content moderation &mdash; where it beat random assignment at surfacing disagreement but failed at improving decision consistency, two goals the digest item collapsed into one.</p>
+  <p>Stronger finding: the dispute rate itself looks like a property of the review architecture, not the content &mdash; confirmed across three domains, though a diverging radiology result stays an open hypothesis.</p>
+  <p class="dossier-path">dossiers/2026-12-08-it-is-published-not-a-preprint-it-measures-no-confidence-at-all-and-the-routing-rule-was-built-as-venire-and-lost-on-decision-consistency.md</p>
 </div>
 
 <h2>Needs your answer</h2>
 
 <div class="item">
-  <p class="question">Should staged demonstrations of embodied AI &mdash; demo videos, launch livestreams, keynote stagings &mdash; count as an interaction surface the ambient lane sweeps for, or stay incidental? One dossier found their disclosure design specified on one IEEE RAS page and tested once.</p>
-  <p class="question">Should the reviewer&rsquo;s verdict vocabulary &mdash; whether a human checker can say &ldquo;unsure&rdquo;, defer or request a second read, not just accept or reject &mdash; become a standing emphasis for the practice and interaction lanes? One dossier found it absent from every review platform read and required by one 1990s regulation.</p>
-  <p class="question">Should the warning-design and risk-communication tradition &mdash; Wogalter, Laughery, Witte &mdash; become a named source the lanes mine alongside the automation literature? One dossier found it owns the severity instrument AI-warning studies lack.</p>
+  <p class="question">Should staged demonstrations of embodied AI &mdash; demo videos, launch livestreams, keynote stagings &mdash; count as an interaction surface the ambient lane sweeps for, or stay incidental? A dossier found their disclosure design specified on one page and tested once.</p>
+  <p class="question">Should the reviewer&rsquo;s verdict vocabulary &mdash; whether a human checker can say &ldquo;unsure,&rdquo; defer, or request a second read, not just accept or reject &mdash; become a standing emphasis for the practice and interaction lanes? A dossier found it absent from every review platform read.</p>
+  <p class="question">Should the warning-design and risk-communication tradition &mdash; Wogalter, Laughery, Witte &mdash; become a named source the lanes mine alongside the automation literature? A dossier found it owns the severity instrument AI-warning studies lack.</p>
   <a class="btn" href="https://github.com/sideri-dev/limen-research/edit/main/QUESTIONS.md">Answer on GitHub &rarr;</a>
 </div>
 
 <h2>Run notes</h2>
 
 <div class="item note">
-  <p><strong>Lane outcomes:</strong> interaction submitted 4, 2 killed to named dedup defects, 2 survived, 2 placed. Capability submitted 5, all survived, 1 placed. Practice submitted 4, all survived, 1 placed. Ambient submitted 2, both survived, 1 placed. No lane returned empty.</p>
+  <p><strong>Lane outcomes:</strong> interaction submitted 4, none killed, all survived, 3 placed. Capability submitted 5, none killed, none placed &mdash; a durability-grounds shutout, not a verification failure. Practice submitted 4, 1 killed as duplicate, 1 placed. Ambient submitted 2, none killed, 1 placed.</p>
   <p>Verified but below today&rsquo;s five-item cap:</p>
   <ul>
-    <li>A scoping review finds assistive/rehabilitative &ldquo;personalized&rdquo; AI mostly personalizes to the body&rsquo;s signal and almost never asks the person wearing it</li>
-    <li>Vercel&rsquo;s design.md guide failed as a straight prose port; paired with a shared vocabulary and a named-failure eval loop, known failures fell from 91 to 39</li>
-    <li>&ldquo;Proactive compute&rdquo; lets an agent use its own idle time to cut test-time cost 7&ndash;15x at matched accuracy</li>
-    <li>A computer-use agent cuts strong-model token spend 84&ndash;88% by routing review on irreversibility rather than on every state change</li>
-    <li>Cursor&rsquo;s own account of its agent harness: mid-conversation model switches cause a cache miss the team chose not to paper over with summarization (the circulating &ldquo;~10x&rdquo; error-reduction figure is corrected here &mdash; the source says only &ldquo;an order of magnitude&rdquo;)</li>
-    <li>A trainable attention mechanism holds quality at 4&ndash;8x KV-cache compression after only 2,000 fine-tuning steps</li>
-    <li>Figma draws the boundary for its design agent&rsquo;s plugins at the edge of the canvas itself</li>
-    <li>An on-device video architecture holds temporal context under a 0.5MB memory envelope</li>
+    <li>Outcome judges pass 86% of realtime voice-agent calls that fail on tool-argument accuracy alone</li>
+    <li>Older, durable (CHI&rsquo;25): interactive message resets, not better logs, let developers debug multi-agent conversations</li>
+    <li>A 0.34-second commitment delay cuts a full-duplex voice agent&rsquo;s retraction rate from 11.6% to 2.2%</li>
+    <li>Qwen4-35B-A3B: Apache-2.0, native 1M-token context, day-one local-tooling support</li>
+    <li>Vercel&rsquo;s AI SDK rejects &ldquo;abort and restart&rdquo; for steering a running agent &mdash; a mid-step steer() call instead (no URL was supplied for this item; none invented)</li>
+    <li>GuardMem: foreground time-to-first-token on an edge device drops 54.5&ndash;82.7% when background memory writes can&rsquo;t block it</li>
+    <li>FlashMEM cuts agent-memory time-to-first-token 30.2% and inference cost up to 93.4% via KV-cache reuse</li>
+    <li>A photorealistic AI &ldquo;classmate&rdquo; nearly doubles children&rsquo;s share of classroom speaking time, but the small-group arm is N=2 and the two conditions&rsquo; gains run through different mechanisms</li>
+    <li>Vercel&rsquo;s own AI Gateway telemetry: agent calls run 86% cached context vs. 12% for chat (no URL was supplied for this item; none invented)</li>
   </ul>
-  <p><strong>Capability-lane shutout pattern:</strong> only one of capability&rsquo;s five survivors placed above the cap this run, continuing a pattern from two prior cycles &mdash; noted for the monthly audit, not treated as a verification failure.</p>
-  <p><strong>Systemic dedup defect &mdash; confirmed recurrence, flagged for the monthly audit:</strong> both of today&rsquo;s interaction-lane kills were resubmissions or duplicates the lane&rsquo;s own 14-day kill-ledger check missed, because each was present further back in the permanent record (31 and 28 days back) rather than within the recent window. Capability and ambient lanes were clean on dedup this run.</p>
-  <p><strong>Branch hygiene:</strong> this run&rsquo;s automatic branch cleanup found 41 stray branches with no shared history with the main line (10 of them fully redundant), but a permissions error blocked deletion of any of them this run &mdash; flagged for manual follow-up directly on GitHub, and did not block today&rsquo;s publish.</p>
+  <p><strong>Source concentration, flagged for the monthly audit:</strong> two of four practice-lane submissions this run were Vercel posts, continuing a pattern already flagged in two prior digests. Neither duplicates existing content, but the recurring single-vendor weighting in the practice lane is worth the auditor&rsquo;s attention.</p>
+  <p><strong>Capability-lane shutout:</strong> all five capability survivors rank below the cap this run on durability grounds, not a verification failure &mdash; continuing a pattern already noted in recent digests.</p>
   <p>Kill ledger:</p>
   <ul>
-    <li>KILLED 2026-12-08 &mdash; a study on the narrative layer of autonomous agents&rsquo; plans and self-reports &mdash; duplicate, named defect (3rd+ resubmission)</li>
-    <li>KILLED 2026-12-08 &mdash; a study on agentic AI companions configured, experienced as autonomous and held accountable &mdash; near-identical republication of an item already published</li>
+    <li>KILLED 2026-12-09 &mdash; Apple&rsquo;s Human Interface Guidelines page on AI-generated results and confirmation for irreversible agent actions &mdash; duplicate-of-digest/dossier, same changelog content already quoted verbatim in six prior dossiers with no new content since</li>
   </ul>
 </div>
 
