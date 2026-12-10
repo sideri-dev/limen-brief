@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Limen — 2026-12-09</title>
+<title>Limen — 2026-12-10</title>
 <style>
   :root {
     --bg: #faf9f7;
@@ -91,61 +91,61 @@
 <body>
 
 <header>
-  <p class="date">Limen — 2026-12-09</p>
-  <p class="read-time">~5 min read</p>
+  <p class="date">Limen — 2026-12-10</p>
+  <p class="read-time">~6 min read</p>
 </header>
 
 <h2>Today</h2>
 
 <div class="item">
-  <h3>1. Writers using AI suggestions slip into an &ldquo;evaluation-first&rdquo; mode that quietly takes over their ideation &mdash; and they never notice it happening.</h3>
-  <p>A CHI 2026 study logged 1,291 AI co-writing sessions across 19 writers and found they routinely engaged a suggestion before finishing their own idea-generation, so the AI&rsquo;s directions seeded what they developed next. &ldquo;They did not notice the AI&rsquo;s influence and felt in full control,&rdquo; because editing the final text felt like full authorship even though the suggestions had already shaped the path &mdash; the researchers name this &ldquo;Reactive Writing,&rdquo; using a deliberately opinionated assistant to make the mechanism visible.</p>
-  <p>Design response: protect a window for the writer&rsquo;s own ideation before any suggestion appears, not just tune suggestion quality.</p>
-  <a class="btn" href="https://arxiv.org/abs/2603.10374">Read the source &rarr;</a>
+  <h3>1. Showing a supervisor what an AI agent actually did, as a structured record of outcomes and reasoning, beats showing them an activity log or trace &mdash; and the win shows up in speed and accuracy, not in how satisfied people say they feel.</h3>
+  <p>A controlled study with 34 participants compared a new representation &mdash; &ldquo;versioned Outcomes and Rationales, their consequential relationships, and inspectable evidence&rdquo; &mdash; against periodic activity summaries for understanding what a long-running AI agent had done. The structured version measurably improved task-relevant understanding and cut the time to reach it, with no difference in reported workload or experience.</p>
+  <p>That&rsquo;s the trap worth naming: a satisfaction survey alone would miss the effect, because people don&rsquo;t notice they understood faster &mdash; they just do. Building an oversight surface for an unattended agent argues for outcome/rationale structure, not a richer log.</p>
+  <a class="btn" href="https://arxiv.org/abs/2612.01143">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>2. People want to interrupt a computer-use agent at the moment it&rsquo;s about to do something irreversible or has clearly gone wrong &mdash; not watch a running trace, and mostly not in real-time detail at all.</h3>
-  <p>A two-phase ACM IUI &rsquo;26 study built a taxonomy from existing agent products plus 8 practitioner interviews, then ran a 20-person Wizard-of-Oz study. One participant: &ldquo;I don&rsquo;t want you to hit the purchase buy button for something that&rsquo;s not cancellable.&rdquo;</p>
-  <p>The 612 coded quotes point to a split worth designing to directly: step-level detail revealed progressively at decision points, keyed to error/stuck-loop detection and irreversibility &mdash; not a continuous always-visible log.</p>
-  <a class="btn" href="https://arxiv.org/abs/2602.07283">Read the source &rarr;</a>
+  <h3>2. Compressing a model&rsquo;s context cache to save memory can flip which instruction it obeys &mdash; nearly 29% of the time, in testing across three popular compressors and three open models.</h3>
+  <p>The researchers measured how often compression caused a model to follow an injected instruction instead of its original system instruction, versus the same model uncompressed: 2,055 of 7,200 decisions reversed. A training-free fix removed 91% of those reversals outright, and up to 100% with annotated span boundaries.</p>
+  <p>The practical takeaway for anyone shipping a cache-compressed deployment: don&rsquo;t assume compression is behavior-neutral for anything carrying a system-level instruction &mdash; test it, or add the fix.</p>
+  <a class="btn" href="https://arxiv.org/abs/2612.14376">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>3. In a university aikido club, an AR training overlay worked better for the person who authored it than for the one who inherited someone else&rsquo;s.</h3>
-  <p>A two-month field deployment (DIS &rsquo;26, Japanese WISS preview corroborating) put individually-made AR particle-effect overlays into a dojo&rsquo;s regular training. Instructors felt the overlays reduced misunderstanding and stress, but using a metaphor someone else made &ldquo;diminished agency unless they incorporated their own interpretations.&rdquo; Learners grasped techniques faster, yet some grew anxious about teaching others later, having never worked through the mechanics themselves &mdash; and the overlay strengthened ties to the instructor who made it while weakening ties to training peers.</p>
-  <p>For shared instructional AR: one authored overlay for every learner trades faster comprehension for measurably less ownership and fewer peer bonds &mdash; a decision to make on purpose.</p>
-  <a class="btn" href="https://doi.org/10.1145/3800645.3812858">Read the source &rarr;</a>
+  <h3>3. A transactional ledger pattern &mdash; not better prompting &mdash; is what stops an AI agent from double-executing a write when something goes wrong mid-task.</h3>
+  <p>Deployed across six real applications (GitLab, Plane, Rocket.Chat, ownCloud, an Excel bridge, LibreOffice) without any changes to the underlying software, the design logs each tool call to a write-ahead log before executing it. Under deliberately injected faults, naive retries duplicated writes 40% of the time and even a cautious &ldquo;check before retrying&rdquo; approach duplicated two-thirds of the time; the ledger approach hit zero duplicates across 465 trials.</p>
+  <p>The decision this settles: don&rsquo;t rely on an agent&rsquo;s own retry judgment to keep a production write-interface safe &mdash; put a transactional layer underneath it.</p>
+  <a class="btn" href="https://arxiv.org/abs/2612.14773">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>4. A usability study of two real commercial computer-use agents found people build their mental model of what the agent is doing after the fact, from whatever happened &mdash; not from any cue the agent gave them.</h3>
-  <p>Georgia Tech researchers reviewed 102 commercial agents&rsquo; marketed use cases and ran a usability study (N=31) on Operator and Manus; 14 of 31 hit an operational error. Their own framing: &ldquo;users built mental models reactively from outcomes rather than proactively from clear system cues, contributing to downstream trust and control breakdowns.&rdquo; Some between-task score comparisons looked dramatic but the authors flag them as underpowered and unadjusted &mdash; cite the mechanism, not the numbers.</p>
-  <p>Decision: surface a legible cue for why the agent did what it did, and treat an SUS score as task-specific, not a general verdict.</p>
-  <a class="btn" href="https://arxiv.org/abs/2509.14528">Read the source &rarr;</a>
+  <h3>4. Red-teaming 113 real scientific software tools, wired into AI agents through the Model Context Protocol, found attack success rates from 16% to 60% depending on the model &mdash; and attacks aimed at corrupting research integrity worked up to 3.2 times more often than attacks aimed at direct harm.</h3>
+  <p>The platform ran 221 real-world policy scenarios against over a thousand tasks at two specificity levels. The gap between attack types is the design-relevant finding: a single blanket safety filter applied uniformly across an agent&rsquo;s tool access will underprotect the softer, more exploitable target.</p>
+  <p>Guardrails for agentic science tooling need to be tuned per failure mode, not applied as one setting.</p>
+  <a class="btn" href="https://arxiv.org/abs/2612.14029">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>5. OpenAI built a roughly million-line internal product with agents writing every line of code, and found that one giant AGENTS.md &ldquo;encyclopedia&rdquo; doesn&rsquo;t work &mdash; a short table of contents does.</h3>
-  <p>Five months, a team of three growing to seven, about 1,500 PRs, zero manually written lines, and an estimate of roughly a tenth of the hand-writing time. Their own account: &ldquo;instead of treating AGENTS.md as the encyclopedia, we treat it as the table of contents&rdquo; &mdash; about 100 lines pointing into versioned docs. They also loosened merge gates on a stated tradeoff: &ldquo;this would be irresponsible in a low-throughput environment&rdquo; &mdash; tracking the agent-throughput/human-review ratio, not code quality generally.</p>
-  <p>Worth testing against the instinct to keep expanding one context file as an agent-run codebase grows.</p>
-  <a class="btn" href="https://openai.com/index/harness-engineering/">Read the source &rarr;</a>
+  <h3>5. A full-duplex voice model gets its first audio out in 0.24 seconds on a single H100 &mdash; and the paper&rsquo;s real finding is that what decided whether it could be trained at all wasn&rsquo;t its size, it was the target representation.</h3>
+  <p>The authors measured a &ldquo;writability gap&rdquo; between representation choices and found codec-token targets are far harder to train against than a speech-LLM&rsquo;s own audio-encoder space. Picking the easier target let a comparatively small, 350-million-parameter model reach usable speech with a 2.6% character error rate at that latency.</p>
+  <p>For anyone budgeting a duplex-voice interface against the roughly 200-millisecond perceptual threshold for natural turn-taking, the lever to pull first is what the model is trained to produce, not how big it is.</p>
+  <a class="btn" href="https://arxiv.org/abs/2612.14317">Read the source &rarr;</a>
 </div>
 
 <h2>Yesterday&rsquo;s dossier</h2>
 
 <div class="item">
-  <p>Yesterday&rsquo;s dossier chased Monday&rsquo;s #1 item &mdash; the Reddit moderation &ldquo;gray area&rdquo; study &mdash; and found the digest wrong on three points. The paper is published and peer-reviewed, not the preprint the digest marked it as. It contains no confidence, calibration or abstention measurement anywhere in its text, so it cannot have shown confidence and disputedness diverging &mdash; its design forecloses that comparison. The routing rule the digest credited to it was actually built and tested two years earlier, as Venire, in content moderation &mdash; where it beat random assignment at surfacing disagreement but failed at improving decision consistency, two goals the digest item collapsed into one.</p>
-  <p>Stronger finding: the dispute rate itself looks like a property of the review architecture, not the content &mdash; confirmed across three domains, though a diverging radiology result stays an open hypothesis.</p>
-  <p class="dossier-path">dossiers/2026-12-08-it-is-published-not-a-preprint-it-measures-no-confidence-at-all-and-the-routing-rule-was-built-as-venire-and-lost-on-decision-consistency.md</p>
+  <p>Yesterday&rsquo;s dossier chased Wednesday&rsquo;s #1 item &mdash; the &ldquo;Reactive Writers&rdquo; co-writing study &mdash; and found it misdescribed in several ways. The 1,291 logged sessions aren&rsquo;t this paper&rsquo;s own data; they&rsquo;re someone else&rsquo;s 2022 experiment, run on a platform with a documented 750ms suggestion trigger, and three of the four authors already worked on that earlier study without disclosing the reuse. The paper never once uses the words &ldquo;delay&rdquo; or &ldquo;latency,&rdquo; so the &ldquo;protect an ideation window&rdquo; framing was an inference, not something the authors tested &mdash; a closer alternative exists, a direction-clarity gate, and the paper only tested half of it.</p>
+  <p>The four writing &ldquo;processes&rdquo; the paper credits to a foundational 1981 model don&rsquo;t actually appear in that 1981 text; that vocabulary comes from a 2012 revision by the same first author. What the wider literature actually supports is gating suggestions on how many of the writer&rsquo;s own ideas exist yet, and requiring a stated reason at acceptance &mdash; both outperform a simple time delay.</p>
+  <p class="dossier-path">dossiers/2026-12-09-the-1291-sessions-are-someone-elses-2022-experiment-at-a-750-ms-trigger-the-paper-never-writes-delay-or-latency-once-and-the-four-processes-it-credits-to-1981-are-not-in-the-1981-paper.md</p>
 </div>
 
 <h2>Needs your answer</h2>
@@ -160,24 +160,24 @@
 <h2>Run notes</h2>
 
 <div class="item note">
-  <p><strong>Lane outcomes:</strong> interaction submitted 4, none killed, all survived, 3 placed. Capability submitted 5, none killed, none placed &mdash; a durability-grounds shutout, not a verification failure. Practice submitted 4, 1 killed as duplicate, 1 placed. Ambient submitted 2, none killed, 1 placed.</p>
+  <p><strong>Lane outcomes:</strong> interaction submitted 4, 3 killed as duplicates, 1 placed. Capability submitted 4, none killed, all 4 placed &mdash; the lane&rsquo;s cleanest sweep in recent cycles. Practice submitted 4, 3 killed, 1 survived below cap. Ambient submitted 2, both killed on dedupe &mdash; zero survivors.</p>
+  <p><strong>Ambient lane empty &mdash; a process failure, not a thin field:</strong> both of today&rsquo;s ambient submissions were straight duplicates of material already published and adjudicated, not a case of nothing to find.</p>
+  <p><strong>A named resubmission defect:</strong> Replit&rsquo;s &ldquo;Free the models&rdquo; was resubmitted today despite being explicitly marked, in a prior digest, as not to be resubmitted unchanged.</p>
+  <p><strong>Two structural dedupe gaps, flagged for next month&rsquo;s audit:</strong> two of the four research lanes currently lack the tooling to check their own submissions against the running index before sending them for verification, leaving that catch entirely to a later stage after the expensive full-fetch work is already done; and one lane&rsquo;s own stated dedupe check this run covered the wrong window &mdash; it reported checking recent days that, on inspection, did not include the digests its duplicates actually came from.</p>
   <p>Verified but below today&rsquo;s five-item cap:</p>
   <ul>
-    <li>Outcome judges pass 86% of realtime voice-agent calls that fail on tool-argument accuracy alone</li>
-    <li>Older, durable (CHI&rsquo;25): interactive message resets, not better logs, let developers debug multi-agent conversations</li>
-    <li>A 0.34-second commitment delay cuts a full-duplex voice agent&rsquo;s retraction rate from 11.6% to 2.2%</li>
-    <li>Qwen4-35B-A3B: Apache-2.0, native 1M-token context, day-one local-tooling support</li>
-    <li>Vercel&rsquo;s AI SDK rejects &ldquo;abort and restart&rdquo; for steering a running agent &mdash; a mid-step steer() call instead (no URL was supplied for this item; none invented)</li>
-    <li>GuardMem: foreground time-to-first-token on an edge device drops 54.5&ndash;82.7% when background memory writes can&rsquo;t block it</li>
-    <li>FlashMEM cuts agent-memory time-to-first-token 30.2% and inference cost up to 93.4% via KV-cache reuse</li>
-    <li>A photorealistic AI &ldquo;classmate&rdquo; nearly doubles children&rsquo;s share of classroom speaking time, but the small-group arm is N=2 and the two conditions&rsquo; gains run through different mechanisms</li>
-    <li>Vercel&rsquo;s own AI Gateway telemetry: agent calls run 86% cached context vs. 12% for chat (no URL was supplied for this item; none invented)</li>
+    <li>Cursor: as models got more reliable, the harness stopped double-checking the agent&rsquo;s work after every task and moved that logic into tools the agent itself controls (191 days old, flagged as a source-concentration risk &mdash; Cursor is already heavily represented in this corpus)</li>
   </ul>
-  <p><strong>Source concentration, flagged for the monthly audit:</strong> two of four practice-lane submissions this run were Vercel posts, continuing a pattern already flagged in two prior digests. Neither duplicates existing content, but the recurring single-vendor weighting in the practice lane is worth the auditor&rsquo;s attention.</p>
-  <p><strong>Capability-lane shutout:</strong> all five capability survivors rank below the cap this run on durability grounds, not a verification failure &mdash; continuing a pattern already noted in recent digests.</p>
   <p>Kill ledger:</p>
   <ul>
-    <li>KILLED 2026-12-09 &mdash; Apple&rsquo;s Human Interface Guidelines page on AI-generated results and confirmation for irreversible agent actions &mdash; duplicate-of-digest/dossier, same changelog content already quoted verbatim in six prior dossiers with no new content since</li>
+    <li>KILLED 2026-12-10 &mdash; Microsoft Copilot telemetry, &ldquo;Setting the Tone&rdquo; (arXiv:2612.00474) &mdash; duplicate-of-digest</li>
+    <li>KILLED 2026-12-10 &mdash; marimo-lens, &ldquo;Where Did This Come From, and Why?&rdquo; (arXiv:2612.05904) &mdash; duplicate-of-digest/duplicate-of-dossier</li>
+    <li>KILLED 2026-12-10 &mdash; Trattner et al., &ldquo;Deciding before AI advice&rdquo; (arXiv:2612.05758) &mdash; duplicate-of-digest</li>
+    <li>KILLED 2026-12-10 &mdash; Replit, &ldquo;Free the models&rdquo; &mdash; named kill-ledger-defect resubmission (explicitly marked &ldquo;do not resubmit unchanged&rdquo; in a prior digest)</li>
+    <li>KILLED 2026-12-10 &mdash; Builder.io, &ldquo;Stop watching your agent work&rdquo; &mdash; duplicate-of-prior-coverage</li>
+    <li>KILLED 2026-12-10 &mdash; ThoughtWorks Technology Radar, &ldquo;Interactive visual plans with agents&rdquo; &mdash; generic-relevance/fails-decision-test</li>
+    <li>KILLED 2026-12-10 &mdash; Rooksby, Muto &amp; Cross, IEEE RO-MAN 2026 proxemics pilot &mdash; duplicate-of-digest</li>
+    <li>KILLED 2026-12-10 &mdash; Kirmayr et al., in-car assistant study, CHI 2026 (arXiv:2602.15569) &mdash; duplicate-of-digest/duplicate-of-dossier</li>
   </ul>
 </div>
 
