@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Limen — 2026-12-10</title>
+<title>Limen — 2026-12-11</title>
 <style>
   :root {
     --bg: #faf9f7;
@@ -91,61 +91,66 @@
 <body>
 
 <header>
-  <p class="date">Limen — 2026-12-10</p>
-  <p class="read-time">~6 min read</p>
+  <p class="date">Limen — 2026-12-11</p>
+  <p class="read-time">~7 min read</p>
 </header>
 
 <h2>Today</h2>
 
 <div class="item">
-  <h3>1. Showing a supervisor what an AI agent actually did, as a structured record of outcomes and reasoning, beats showing them an activity log or trace &mdash; and the win shows up in speed and accuracy, not in how satisfied people say they feel.</h3>
-  <p>A controlled study with 34 participants compared a new representation &mdash; &ldquo;versioned Outcomes and Rationales, their consequential relationships, and inspectable evidence&rdquo; &mdash; against periodic activity summaries for understanding what a long-running AI agent had done. The structured version measurably improved task-relevant understanding and cut the time to reach it, with no difference in reported workload or experience.</p>
-  <p>That&rsquo;s the trap worth naming: a satisfaction survey alone would miss the effect, because people don&rsquo;t notice they understood faster &mdash; they just do. Building an oversight surface for an unattended agent argues for outcome/rationale structure, not a richer log.</p>
-  <a class="btn" href="https://arxiv.org/abs/2612.01143">Read the source &rarr;</a>
+  <h3>1. Turn-taking in group conversation doesn&rsquo;t come free with a smarter model &mdash; a 120,000-conversation benchmark shows every LLM tested fails at it zero-shot, and only training fixes it.</h3>
+  <span class="tag">(single-source, peer-reviewed &mdash; Interspeech 2026, accepted oral)</span>
+  <p>Eight LLMs were tested on when to speak or yield the floor across three multi-party conversation corpora; all eight consistently failed. Supervised fine-tuning with reasoning traces lifted balanced accuracy by up to 23 points &mdash; the paper&rsquo;s own conclusion is that this &ldquo;is not an emergent capability; it must be explicitly trained.&rdquo;</p>
+  <p>For any multi-party voice or duplex product: turn-taking competence is a training investment, not something a better base model hands you for free.</p>
+  <a class="btn" href="https://arxiv.org/abs/2603.11409">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>2. Compressing a model&rsquo;s context cache to save memory can flip which instruction it obeys &mdash; nearly 29% of the time, in testing across three popular compressors and three open models.</h3>
-  <p>The researchers measured how often compression caused a model to follow an injected instruction instead of its original system instruction, versus the same model uncompressed: 2,055 of 7,200 decisions reversed. A training-free fix removed 91% of those reversals outright, and up to 100% with annotated span boundaries.</p>
-  <p>The practical takeaway for anyone shipping a cache-compressed deployment: don&rsquo;t assume compression is behavior-neutral for anything carrying a system-level instruction &mdash; test it, or add the fix.</p>
-  <a class="btn" href="https://arxiv.org/abs/2612.14376">Read the source &rarr;</a>
+  <h3>2. Figma found that telling an AI agent to check code before running it doesn&rsquo;t work as a security control &mdash; so it moved enforcement outside the model entirely.</h3>
+  <span class="tag">(single-source, vendor-primary)</span>
+  <p>Figma rejected a shared sandbox because a shared file shouldn&rsquo;t let one collaborator&rsquo;s agent-written code act &ldquo;on another user&rsquo;s behalf&rdquo; &mdash; the risk being stolen tokens and exfiltrated data. Credentials now issue just-in-time per prompt, and egress is enforced by a proxy outside the sandbox, because, in Figma&rsquo;s own words, &ldquo;prompt instructions telling agents to inspect scripts before running them didn&rsquo;t hold.&rdquo;</p>
+  <p>The lesson generalizes: in any multi-tenant agent product, prompt-level rules aren&rsquo;t a security boundary &mdash; isolation and credential scope must live outside the model&rsquo;s control.</p>
+  <a class="btn" href="https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>3. A transactional ledger pattern &mdash; not better prompting &mdash; is what stops an AI agent from double-executing a write when something goes wrong mid-task.</h3>
-  <p>Deployed across six real applications (GitLab, Plane, Rocket.Chat, ownCloud, an Excel bridge, LibreOffice) without any changes to the underlying software, the design logs each tool call to a write-ahead log before executing it. Under deliberately injected faults, naive retries duplicated writes 40% of the time and even a cautious &ldquo;check before retrying&rdquo; approach duplicated two-thirds of the time; the ledger approach hit zero duplicates across 465 trials.</p>
-  <p>The decision this settles: don&rsquo;t rely on an agent&rsquo;s own retry judgment to keep a production write-interface safe &mdash; put a transactional layer underneath it.</p>
-  <a class="btn" href="https://arxiv.org/abs/2612.14773">Read the source &rarr;</a>
+  <h3>3. A &ldquo;cumulative consent ledger&rdquo; makes people understand and decide faster on AI-agent approval requests than a plain chronological log &mdash; but the paper&rsquo;s own numbers don&rsquo;t yet show it makes approvals safer.</h3>
+  <span class="tag">(single-source, unaccepted preprint &mdash; under review at AAAI-27)</span>
+  <p>Across 80 participants and 960 decisions, the ledger cut unsafe approvals from 32.5% to 24.2% and improved comprehension and speed, but the safety gap&rsquo;s confidence interval crosses zero.</p>
+  <p>Worth adopting for the comprehension and speed gains, which are real &mdash; just don&rsquo;t sell it as a proven safety win.</p>
+  <a class="btn" href="https://arxiv.org/abs/2611.28454">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>4. Red-teaming 113 real scientific software tools, wired into AI agents through the Model Context Protocol, found attack success rates from 16% to 60% depending on the model &mdash; and attacks aimed at corrupting research integrity worked up to 3.2 times more often than attacks aimed at direct harm.</h3>
-  <p>The platform ran 221 real-world policy scenarios against over a thousand tasks at two specificity levels. The gap between attack types is the design-relevant finding: a single blanket safety filter applied uniformly across an agent&rsquo;s tool access will underprotect the softer, more exploitable target.</p>
-  <p>Guardrails for agentic science tooling need to be tuned per failure mode, not applied as one setting.</p>
-  <a class="btn" href="https://arxiv.org/abs/2612.14029">Read the source &rarr;</a>
+  <h3>4. Figma&rsquo;s second design-system post this cycle: AI-generated drift gets fixed by importing the right token, not by matching the pixel that looks closest.</h3>
+  <span class="tag">(single-source, vendor-primary)</span>
+  <p>&ldquo;Matching that color won&rsquo;t tell the agent which token was intended,&rdquo; Figma writes &mdash; the fix belongs at the binding, in the shared library, not inside the one generated screen, &ldquo;because making the fix in the output itself means the problem will keep showing up.&rdquo;</p>
+  <p>A concrete rule for any team building AI UI generation against a design system.</p>
+  <a class="btn" href="https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/">Read the source &rarr;</a>
 </div>
 
 <hr>
 
 <div class="item">
-  <h3>5. A full-duplex voice model gets its first audio out in 0.24 seconds on a single H100 &mdash; and the paper&rsquo;s real finding is that what decided whether it could be trained at all wasn&rsquo;t its size, it was the target representation.</h3>
-  <p>The authors measured a &ldquo;writability gap&rdquo; between representation choices and found codec-token targets are far harder to train against than a speech-LLM&rsquo;s own audio-encoder space. Picking the easier target let a comparatively small, 350-million-parameter model reach usable speech with a 2.6% character error rate at that latency.</p>
-  <p>For anyone budgeting a duplex-voice interface against the roughly 200-millisecond perceptual threshold for natural turn-taking, the lever to pull first is what the model is trained to produce, not how big it is.</p>
-  <a class="btn" href="https://arxiv.org/abs/2612.14317">Read the source &rarr;</a>
+  <h3>5. A trained-latent alternative to stuffing context with text cuts the cost of compacting a long AI agent&rsquo;s context by 5.6x, and helps multi-agent systems pick the right answer more often.</h3>
+  <span class="tag">(single-source, no stated venue)</span>
+  <p>On retrieval tasks it matches text accuracy with up to 19x fewer tokens; where only some subagents are right, it picks the correct one 86.6% of the time versus 76.5-77.2% for text synthesis.</p>
+  <p>Unreviewed, no stated venue, the weakest-sourced item today &mdash; but it bears directly on a long-running agent&rsquo;s memory-cost budget.</p>
+  <a class="btn" href="https://arxiv.org/abs/2612.15697">Read the source &rarr;</a>
 </div>
 
 <h2>Yesterday&rsquo;s dossier</h2>
 
 <div class="item">
-  <p>Yesterday&rsquo;s dossier chased Wednesday&rsquo;s #1 item &mdash; the &ldquo;Reactive Writers&rdquo; co-writing study &mdash; and found it misdescribed in several ways. The 1,291 logged sessions aren&rsquo;t this paper&rsquo;s own data; they&rsquo;re someone else&rsquo;s 2022 experiment, run on a platform with a documented 750ms suggestion trigger, and three of the four authors already worked on that earlier study without disclosing the reuse. The paper never once uses the words &ldquo;delay&rdquo; or &ldquo;latency,&rdquo; so the &ldquo;protect an ideation window&rdquo; framing was an inference, not something the authors tested &mdash; a closer alternative exists, a direction-clarity gate, and the paper only tested half of it.</p>
-  <p>The four writing &ldquo;processes&rdquo; the paper credits to a foundational 1981 model don&rsquo;t actually appear in that 1981 text; that vocabulary comes from a 2012 revision by the same first author. What the wider literature actually supports is gating suggestions on how many of the writer&rsquo;s own ideas exist yet, and requiring a stated reason at acceptance &mdash; both outperform a simple time delay.</p>
-  <p class="dossier-path">dossiers/2026-12-09-the-1291-sessions-are-someone-elses-2022-experiment-at-a-750-ms-trigger-the-paper-never-writes-delay-or-latency-once-and-the-four-processes-it-credits-to-1981-are-not-in-the-1981-paper.md</p>
+  <p>Yesterday&rsquo;s dossier checked PARSE, Wednesday&rsquo;s #1, and found the win narrower than it reads: the comprehension gain comes from three questions per condition, and the study ran underpowered against its own result. The &ldquo;no difference in workload&rdquo; finding isn&rsquo;t a null either &mdash; all six workload measures moved against PARSE, one significantly, with no equivalence test run to justify calling it a wash.</p>
+  <p>The representation it offers as new &mdash; versioned outcomes with rationale &mdash; has been a W3C web standard since 2013 and shipped in a 2006 research tool; the genuinely new part is having an LLM write that rationale for free, since cost always killed this idea before. Most tellingly, PARSE&rsquo;s own participants rated its two defining features &mdash; version history and item links &mdash; least useful, rating the baseline&rsquo;s plain-summary mechanism highest.</p>
+  <p class="dossier-path">dossiers/2026-12-10-the-objective-win-is-three-questions-wide-the-null-is-31-percent-powered-and-the-papers-own-participants-rated-versioning-and-dependency-links-least-useful.md</p>
 </div>
 
 <h2>Needs your answer</h2>
@@ -157,27 +162,37 @@
   <a class="btn" href="https://github.com/sideri-dev/limen-research/edit/main/QUESTIONS.md">Answer on GitHub &rarr;</a>
 </div>
 
+<h2>This week</h2>
+
+<div class="item">
+  <p><strong>Pattern 1 &mdash; Deferral gates measure only the AI side.</strong> Two imaging gates, a moderation gate and a coding-agent approval gate all route hard cases to a person and grade themselves almost entirely on the AI&rsquo;s share. Where measured, the person is markedly worse on exactly the cases sent to them, gets worse with exposure over a session, and is charged nothing for what the gate quietly keeps &mdash; so &ldquo;routed to a human&rdquo; isn&rsquo;t a safety claim until that partition&rsquo;s accuracy is shown.</p>
+  <p><strong>Pattern 2 &mdash; Fast, provisional output needs a deliberate commitment delay, and nobody measures the retraction.</strong> In duplex voice and generative preview, a small, intentional pause before committing &mdash; not maximum speed &mdash; buys measurably fewer retractions and turn errors. The gap in both fields is the same: every measurement is of the model, and no study scores what a person does when the provisional answer they already acted on changes underneath them.</p>
+</div>
+
 <h2>Run notes</h2>
 
 <div class="item note">
-  <p><strong>Lane outcomes:</strong> interaction submitted 4, 3 killed as duplicates, 1 placed. Capability submitted 4, none killed, all 4 placed &mdash; the lane&rsquo;s cleanest sweep in recent cycles. Practice submitted 4, 3 killed, 1 survived below cap. Ambient submitted 2, both killed on dedupe &mdash; zero survivors.</p>
-  <p><strong>Ambient lane empty &mdash; a process failure, not a thin field:</strong> both of today&rsquo;s ambient submissions were straight duplicates of material already published and adjudicated, not a case of nothing to find.</p>
-  <p><strong>A named resubmission defect:</strong> Replit&rsquo;s &ldquo;Free the models&rdquo; was resubmitted today despite being explicitly marked, in a prior digest, as not to be resubmitted unchanged.</p>
-  <p><strong>Two structural dedupe gaps, flagged for next month&rsquo;s audit:</strong> two of the four research lanes currently lack the tooling to check their own submissions against the running index before sending them for verification, leaving that catch entirely to a later stage after the expensive full-fetch work is already done; and one lane&rsquo;s own stated dedupe check this run covered the wrong window &mdash; it reported checking recent days that, on inspection, did not include the digests its duplicates actually came from.</p>
-  <p>Verified but below today&rsquo;s five-item cap:</p>
+  <p><strong>Lane outcomes:</strong> interaction submitted 4, 3 killed as duplicates/named defects, 1 placed &mdash; a notably weak hit rate this cycle. Capability submitted 4, all 4 survived verification clean. Practice submitted 4, 1 killed as duplicate, 3 survived (2 placed). Ambient submitted 1, it survived and ranks #1 overall &mdash; correctly thin, not padded.</p>
+  <p><strong>Figma source concentration, flagged again:</strong> today&rsquo;s items 2 and 4 are both Figma blog posts, and a third distinct Figma post is already in this week&rsquo;s coverage below cap &mdash; three to four distinct, genuinely non-duplicate Figma posts have now cleared verification across roughly two weeks. Not a reason to kill any of them on the merits; flagged for the monthly audit, which already has this pattern on record.</p>
+  <p><strong>Sourcing-policy gap, not a research-direction question:</strong> the interaction lane identified a relevant trust-repair paper at an LREC/ACL Anthology venue this run but did not submit it, because that venue isn&rsquo;t currently a named source for that lane. Whether to add it is a named-source-expansion decision, the same category as two prior source additions, properly made through a dedicated process rather than folded into this run &mdash; noted here rather than resolved.</p>
+  <p><strong>A cross-lane item left unpublished, by the verifier&rsquo;s own ranking:</strong> a Google voice-latency figure (time-to-first-audio cut to 0.39 seconds, independently corroborated) ranked below today&rsquo;s cap because it arrived outside the normal lane-submission process, is older than this pipeline&rsquo;s usual window for that kind of claim, and carries no stated design reasoning beyond the number itself. Four stronger, better-fitted items already filled the cap without it.</p>
+  <p><strong>Standing questions:</strong> the channel that carries open questions is at its cap this run (five open), so no new question was added regardless of what surfaced. Four of the five open questions carry answers explicitly marked as a delegated judgment call rather than a first-party decision, so they remain open rather than resolved.</p>
+  <p>No item in today&rsquo;s top 5 required a relevance-line rewrite in this render.</p>
+  <p>Verified but below today&rsquo;s five-item cap (do not resubmit unchanged):</p>
   <ul>
-    <li>Cursor: as models got more reliable, the harness stopped double-checking the agent&rsquo;s work after every task and moved that logic into tools the agent itself controls (191 days old, flagged as a source-concentration risk &mdash; Cursor is already heavily represented in this corpus)</li>
+    <li>Pre-tool safety gates fail open or closed depending on the harness, not the gate&rsquo;s own logic &mdash; identical guards swing attack-success rate 50&ndash;62.5 points from crash-handling alone</li>
+    <li>Acceptance-aware draft-model quantization (OPQSpec) reaches 6.06x end-to-end speedup over autoregressive decoding, on older base models</li>
+    <li>Ink &amp; Switch&rsquo;s Livelymerge: an agent joins a live multiplayer document as just another user, no bespoke assistant UI needed</li>
+    <li>Confidence-based routing cuts verifier calls ~83% in a streaming clinical-dialogue agenda tracker (ATLAS)</li>
+    <li>Google Gemini 4 Live cuts voice time-to-first-audio to 0.39s &mdash; see note above</li>
   </ul>
+  <p><strong>Housekeeping:</strong> a digest 15 days old moved to the archive this run. Branch-reconciliation found one stray branch already merged and pushed, whose remote deletion call failed on a permissions error &mdash; the branch is merged and harmless either way, flagged for manual attention.</p>
   <p>Kill ledger:</p>
   <ul>
-    <li>KILLED 2026-12-10 &mdash; Microsoft Copilot telemetry, &ldquo;Setting the Tone&rdquo; (arXiv:2612.00474) &mdash; duplicate-of-digest</li>
-    <li>KILLED 2026-12-10 &mdash; marimo-lens, &ldquo;Where Did This Come From, and Why?&rdquo; (arXiv:2612.05904) &mdash; duplicate-of-digest/duplicate-of-dossier</li>
-    <li>KILLED 2026-12-10 &mdash; Trattner et al., &ldquo;Deciding before AI advice&rdquo; (arXiv:2612.05758) &mdash; duplicate-of-digest</li>
-    <li>KILLED 2026-12-10 &mdash; Replit, &ldquo;Free the models&rdquo; &mdash; named kill-ledger-defect resubmission (explicitly marked &ldquo;do not resubmit unchanged&rdquo; in a prior digest)</li>
-    <li>KILLED 2026-12-10 &mdash; Builder.io, &ldquo;Stop watching your agent work&rdquo; &mdash; duplicate-of-prior-coverage</li>
-    <li>KILLED 2026-12-10 &mdash; ThoughtWorks Technology Radar, &ldquo;Interactive visual plans with agents&rdquo; &mdash; generic-relevance/fails-decision-test</li>
-    <li>KILLED 2026-12-10 &mdash; Rooksby, Muto &amp; Cross, IEEE RO-MAN 2026 proxemics pilot &mdash; duplicate-of-digest</li>
-    <li>KILLED 2026-12-10 &mdash; Kirmayr et al., in-car assistant study, CHI 2026 (arXiv:2602.15569) &mdash; duplicate-of-digest/duplicate-of-dossier</li>
+    <li>KILLED 2026-12-11 &mdash; &ldquo;PaperTrail&rdquo; claim-evidence CHI 2026 study, Martin-Boyle, Leckey, Brown &amp; Kaur (arXiv:2602.21045) &mdash; duplicate-of-digest</li>
+    <li>KILLED 2026-12-11 &mdash; Uncertainty-granularity study, Villavicencio, Pan &amp; Wang, ACM FAccT &rsquo;26 (arXiv:2605.28571) &mdash; duplicate-of-dossier, named kill-ledger defect (5th+ resubmission)</li>
+    <li>KILLED 2026-12-11 &mdash; &ldquo;Delegation regret&rdquo; in OpenClaw, Pochampally, An &amp; Chen (arXiv:2607.18257) &mdash; duplicate-of-digest, named kill-ledger defect</li>
+    <li>KILLED 2026-12-11 &mdash; Notion&rsquo;s custom agents, safety via access control, Notion Blog (Keenan &amp; Brackett) &mdash; duplicate-of-digest</li>
   </ul>
 </div>
 
